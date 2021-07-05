@@ -72,7 +72,7 @@ Difference | Can also find the difference between options. For example finding o
 Best/Worst Seasons | Special mode where you'll see the best/worst season stretch the player for each stat | show-best-season, show-worst-season:3
 Seasons Leading | Special mode where you'll see how often a player led the league, or finished in the top X, of each stat | show-seasons-leading, show-seasons-leading:5
 Special Stats | Some stats are hidden by default, but can be configured to be shown through the query. These include the team record or team score in games the player has played in | show-record, last 20 games show-score
-Escaping | Certain reserved characters, most notably "+", must be escaped with a backslash if they appear in the option. Reddit will hide the backslash so don't freak out if its missing from your comment | stat:wRC\+:200
+Escaping | Certain reserved characters, most notably "+", must be escaped with a backslash if they appear in the option. Reddit will hide the backslash so don't freak out if its missing from your comment | stat:wRC\\+:200
 
 # Search Results
 I use my own sorting method when multiple players come back in a search. The two biggest factors are if a player is currently active or made the HOF, however it also takes into account making all star games/pro bowls, career length, etc. If the comparison isn't bringing back the right players, usually you can get the right one by specifying a full name (William Michael Smith vs William Dills Smith). In even rarer cases where full names are exactly the same, you can use Sports Reference IDs (ahose01 vs ahose02).
