@@ -1,3 +1,10 @@
+# Reddit Accounts
+[https://www.reddit.com/user/Sweetpotatonvenison/](Sweetpotatonvenison)
+[https://www.reddit.com/user/Sweetpotatonvenison/](Sweetpotatonvenison)
+[https://www.reddit.com/user/Sweetpotatonvenison/](Sweetpotatonvenison)
+[https://www.reddit.com/user/Sweetpotatonvenison/](Sweetpotatonvenison)
+
+
 # Format
 
 To start a comparison, make a comment on reddit or send a message to the bot in the following format:
