@@ -1,0 +1,52 @@
+For information specific to the NFL Comparison Bot. For generic bot info check out the [main page](https://github.com/gh674055/sports-compare-bots/wiki/Generic-Bot-Info)
+
+# Format
+
+To start a comparison, make a comment on reddit or send a message to the bot in the following format:
+
+**!nflcompare \<Players To Compare> [Query Options]**
+
+# MLB Specific Query Options
+These query options will only work with the MLB Compare Bot
+
+Type| Explanation | Examples
+---|---|----
+Time | Can have any comparison only include games based on time. Morning games are before noon eastern, early afternoon games before 3, late afternoon games before 6, night games after 6 | morning, early-afternoon, late-afternoon, night
+Primetime | Can only include primetime games. I consider any games not on Sunday, any Sunday games not in the early or late afternoon, and any playoff games primetime	| primetime, last 6 primetime games
+Team Conference | Can have any comparison only include playing for a certain league| team-conference:Eastern, 2010-2014 team-conference:Western
+Opponent Conference  | Can have any comparison only include playing against a certain conference | opponent-conference:Eastern, 2010-2014 opponent-conference:Western
+Interconference/Intraconference	| Can have any comparison only include interconference or intraconference games	| Interconference, Intraconference
+Team Division | Can have any comparison only include playing a certain division	| team-division:Metropolitan, 2010-2014 team-divsion:Atlantic
+Opponent Division | Can have any comparison only include playing against a certain division | opponent-division:Metropolitan, 2010-2014 opponent-divsion:Atlantic
+Interdivision/Intradivision | Can have any comparison only include interdivision or intradivision games	| Interdivision, Intradivision
+Playing condition | Condition/weather related splits, based on the weather at game start | outdoors, dome, grass, artificial, temperature:min-32, humidity:50-70, wind:10-20, wind-chill:min-32
+Before/After Bye | Bring back stats for games that occurred before or after a players bye game | before-bye, after-bye
+Game Before/After Bye | Bring back stats for the specific game that occurred right before or after a players bye game | game-before-bye, game-after-bye
+Winning/Losing/Playoff Opponents | Can only include games against teams that ended up having a winning record, losing record, or made the playoffs at the end of the season | winning-opponents, losing-opponents, 2010-2014 playoff-opponents
+Current Winning/Losing Opponents | Can only include games against teams that had a winning/losing record at the time of the game | current-winning-opponents, current-losing-opponents
+Opponent Points/Points Allowed Ranking | Can only include games against teams that had a top points/points allowed ranking at the end of the season. Can also be reversed to bring back the worst teams| opponent-points-rank:10, opponent-points-allowed-rank:3-5, opponent-points-rank:5:reverse
+Opponent Yards/Yards Allowed Ranking | Can only include games against teams that had a top yards/yards allowed ranking at the end of the season. Can be reversed | opponent-yards-rank:10, opponent-yards-allowed-rank:3-5, opponent-yards-rank:5:reverse
+Opponent Pass/Rush Ranking | The same ranking can be done specifically for rush tds/yards or pass tds/yards | opponent-pass-td-rank:10, opponent-rush-yards-allowed-rank:3-5, opponent-pass-yards-rank:5:reverse
+Opponent Passer Rating/ANY/A Ranking | The same ranking can be done for passer rating or any/a | opponent-passer-rating-rank:10, opponent-any/a-allowed-rank:3-5, opponent-passer-rating-allowed-rank:5:reverse
+Opponent Fantasy Position Ranking | Can only include games against teams that had a top fantasy points allowed ranking against a certain position (QB, RB, WR, TE). Can be reversed | opponent-fantasy-qb-rank:10, opponent-fantasy-rb-rank:3-5, opponent-fantasy-wr-rank:5:reverse
+Rate Ranking | All the above ranking comparison can be done per play/att, instead of raw points/yards | opponent-points-rank:10:rate, team-pass-td-allowed-rank:3-5:rate
+Injury Report | Only include games a player was listed as Probable, Questionable, Doubtful, or appeared on the injury report at all. Starts working in the 2009 season | Probable, Questionable, Injured
+Favorite/Underdog | How a player does as a favorite/underdog | Favorite, Underdog
+Spread | How a player does facing a certain spread (+ for underdog, - for favored) | spread:10-MAX, spread:MIN--7
+Fantasy	| Fantasy stats are shown by default on some subs, but hidden by default on others. You can override this behavior with an option | fantasy, not fantasy
+
+# Stat Coverage
+All of the data for the bot comes from Pro Football Reference. Because of this stats will not update until they are posted to PRef, which is usually the morning after games.
+
+# Fantasy Scoring
+Event | Points
+---|---
+Passing TD | 4
+All Purpose TD | 6
+All Purpose 2PM | 2
+25 Yards Passing | 1
+10 Yards Scrimmage | 1
+Int | -2
+Fumble Lost | -2
+
+If you notice a slight difference with standard scoring and QBs, it's probably because I don't give any points for passing 2PMs. As far as I can tell pro football reference doesn't show these anywhere
