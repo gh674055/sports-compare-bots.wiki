@@ -1,4 +1,4 @@
-For information specific to the MLB Comparison Bot. For generic bot info check out the [main page](https://github.com/gh674055/sports-compare-bots/wiki/Generic-Bot-Info)
+For information specific to the MLB Comparison Bot. For generic bot info check out the home page
 
 # Format
 
