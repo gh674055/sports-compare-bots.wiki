@@ -49,3 +49,6 @@ Special Stats | Along with the special stats mentioned on the main page, there a
 
 # Live Stats
 Stats brought back by the bot will update live before stats are posted to Baseball Reference. However this does not work with BRef specific stats (WAR, DRS, WPA, etc) that I can't calculate myself. If you see an asterisk next to these stats it means there was a game in the comparison that BRef doesn't have yet, so these stats are not updated live.
+
+# Stat coverage
+90% of the time stats are coming from Baseball Reference, in which case the stat coverage will match [theirs](https://www.baseball-reference.com/about/coverage.shtml). However this will change if you perform any fancy query that requires play by play data (batter vs pitcher, stats by inning, out, men on base, etc.). I pull play by play data from the MLB API, which only as of now starts having data in 1974.
