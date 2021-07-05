@@ -1,0 +1,52 @@
+For information specific to the MLB Comparison Bot. For generic bot info check out the [main page](https://github.com/gh674055/sports-compare-bots/wiki/Generic-Bot-Info)
+
+# Format
+
+To start a comparison, make a comment on reddit or send a message to the bot in the following format:
+
+**!mlbcompare \<Players To Compare> [Query Options]**
+
+# MLB Specific Query Options
+These query options will only work with the MLB Compare Bot
+
+Type| Explanation | Examples
+---|---|----
+Series Game | Only grab certain playoff series games | series-game:7, series-game:1-4
+Elimination/Clinching/Winner Take All | Only grab elimination, clinching, or winner take all playoff games | elimination, clinching, winner-take-all, last 3 years elimination
+Ahead/Behind/Even In Series | Only playoff games the player's team was ahead, behind, or even in the series | ahead-in-series, behind-in-series, last 3 years even-in-series
+Stadium | Only include games played in a specific stadium. Stadium name will have to match what the MLB API has them as | stadium:(fenway park), 2012 stadium:(wrigley field)
+Time | Can have any comparison only include day or night games | day, 2016 night
+Team League | Can have any comparison only include playing for a certain league	| team-league:NL, 2010-2014 team-league:AL
+Opponent League	| Can have any comparison only include playing against a certain league	| opponent-league:NL, 2010-2014 opponent-league:AL
+Interleague/Intraleague	| Can have any comparison only include interleague or intraleague games	| Interleague, Intraleague
+Team Division | Can have any comparison only include playing a certain division	| team-division:NL-East, 2010-2014 team-divsion:AL-West
+Opponent Division | Can have any comparison only include playing against a certain division | opponent-division:NL-East, 2010-2014 opponent-divsion:AL-West
+Interdivision/Intradivision | Can have any comparison only include interdivision or intradivision games	| Interdivision, Intradivision
+Batter Against | Batter stats against a specific pitcher | batting-against:(kershaw), 2021 batting-against:(cole)
+First/Last Plate Appearances/Innings Pitched | See a players stats over their first/last plate appearances, at bats, innings pitched, batters faced, or pitches thrown | first 1000 plate-appearances, last 2000 at-bats, first 100 innings, last 500 batters-faced, first 500 pitches
+First/Last Plate Appearances/Innings Pitched Shortcuts | Perform the comparison based on whichever player has the least amount of plate appearances, innings pitched, etc. | first-plate-appearances, last-innings, first-pitches
+Platoon | Platoon splits | facing-righty, facing-lefty, batting-righty, pitching-lefty
+Position | Splits by position | position:2B, position:7-9, pinch-hitting
+Inning | Splits by inning | inning:1st, inning:7-9, extra-innings, last-inning
+Leading Off | Stats when leading off any inning, leading off the game (either top or bottom of the first), or leading off the whole game (top of first only) | leading-off-inning, leading-off-game, leading-off-whole-game
+Out | Splits by number of outs | outs:0, outs:1-2, last-out
+Men On Base | Splits by men on base | bases-empty, men-on-base, bases-loaded, risp, man-on-third, men-on-base-number:2
+Count | Splits related to the count | count:1-2, after-count:1-2, swinging-on-count:3-0, strikes:2, balls:1, batter-ahead, pitcher-ahead, even-count, first-pitch, swung-at-first-pitch
+Situation | Splits based on the game situation. For example walk-off tells you how many walk-off Hs/HRs/etc a player had, walk-off-opp tells you their stats in walk off opportunities | walk-off, walk-off-opp, go-ahead, go-ahead-opp, game-tying, game-tying-opp, tying-on-base, go-ahead-at-bat, winning-on-deck, last-batter
+Score | Splits based on the score/score margin at the time of the event | score:5-3, score-margin:6-MAX, score-margin:-1-1
+Time Through Lineup/Facing Opponent | Splits based on the number of times through a lineup, or number of times facing a specific opponent | time-through-lineup:2, time-facing-opponent:3-MAX
+Pitch Count/Innings Pitched | Splits after throwing a certain number of pitches or innings | pitch-count:90, innings-pitched:7
+Batting In Front Of/Behind | Batting splits while appearing in the order in front of or behind a specific player | batting-in-front:(trout), batting-behind:(trout)
+Playing condition | Condition/weather related splits, based on the weather at game start | grass, artificial, rain, clear, temperature:90, wind:10-20 
+Detailed Location | More location related splits | country:(Japan), state:CA, city:(new york), time-zone:EDT
+Caught By | Pitcher splits based on the catcher | caught-by:(gary sanchez), caught-by:(higgy)
+Umpire | Splits based on the umpire or home plate umpire | umpire:(Joe West), home-plate-umpire:(Joe West)
+Statcast | Query options related to statcast data | fastball, pitch-speed:100, pitch-spin:min-2300, exit-velocity:100, hit-distance:400, launch-angle:10-15
+Opponent Standings/Runs/Runs Allowed Ranking | Can only include games against teams that had a top standings, runs, or runs allowed ranking at the end of the season. Can also reverse the ranking to bring back the worst teams | opponent-standings-rank:10, opponent-runs-rank:5-15, opponent-runs-allowed-rank:3-5, opponent-standings-rank:10:reverse
+Opponent wRC+/ERA- Ranking | The same ranking can be done for wRC+ or ERA-. The "+" in wRC+ must be escaped | opponent-wrc\+-rank:10, opponent-era--rank:3-5, opponent-wrc\+-rank:5:reverse
+Save Situation | Only include games the player entered in a save situation or non save situation | save-situation, 2018 non-save-situation
+Position | By default stats are brought up based on the position of the first dude, but you override this by putting "batting" or "pitching" anywhere in the query | batting, 2010 to 2019 pitching
+Special Stats | Along with the special stats mentioned on the main page, there are some specific to the MLB | show-statcast, show-run-support
+
+# Live Stats
+Stats brought back by the bot will update live before stats are posted to Baseball Reference. However this does not work with BRef specific stats (bWAR, DRS, WPA, etc) that I can't calculate myself. If you see an asterisk next to these stats it means there was a game in the comparison that BRef doesn't have yet, so these stats are not updated live.
