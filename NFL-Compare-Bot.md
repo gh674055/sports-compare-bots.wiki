@@ -33,6 +33,7 @@ Rate Ranking | All the above ranking comparison can be done per play/att, instea
 Injury Report | Only include games a player was listed as Probable, Questionable, Doubtful, or appeared on the injury report at all. Starts working in the 2009 season | Probable, Questionable, Injured
 Favorite/Underdog | How a player does as a favorite/underdog | Favorite, Underdog
 Spread | How a player does facing a certain spread (+ for underdog, - for favored) | spread:10-MAX, spread:MIN--7
+Position | By default stats are brought up based on the position of the first dude, but you override this by putting the PFR position you want anywhere in the query | WR, 2010 to 2019 QB
 Fantasy	| Fantasy stats are shown by default on some subs, but hidden by default on others. You can override this behavior with an option | fantasy, not fantasy
 
 # Stat Coverage
