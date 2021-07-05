@@ -89,3 +89,6 @@ I don't have the bot looking for comments on all of reddit, just a specific list
 [nbacomparebot](https://www.reddit.com/user/nbacomparebot)
 
 [Sweetpotatonvenison](https://www.reddit.com/user/Sweetpotatonvenison) (Non-bot account I actually use reddit with and check for messages)
+
+# General Usage/Testing
+To just randomly use the bot you can send a message to right bots account. I also usually have a thread up on the bots [subreddit](https://www.reddit.com/r/sportscomparebots) for testing
