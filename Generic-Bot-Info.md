@@ -79,12 +79,13 @@ I use my own sorting method when multiple players come back in a search. The two
 I don't have the bot looking for comments on all of reddit, just a specific list of subs. If you want me to add a new sub just hit me up on reddit or open a issue
 
 # Reddit Accounts
-[https://www.reddit.com/user/mlbcomparebot/](mlbcomparebot)
 
-[https://www.reddit.com/user/nflcomparebot/](nflcomparebot)
+[mlbcomparebot](https://www.reddit.com/user/mlbcomparebot)
 
-[https://www.reddit.com/user/nhlcomparebot/](nhlcomparebot)
+[nflcomparebot](https://www.reddit.com/user/nflcomparebot)
 
-[https://www.reddit.com/user/nbacomparebot/](nbacomparebot)
+[nhlcomparebot](https://www.reddit.com/user/nhlcomparebot)
 
-[https://www.reddit.com/user/Sweetpotatonvenison/](Sweetpotatonvenison) (Non-bot account I actually use reddit with and check for messages)
+[nbacomparebot](https://www.reddit.com/user/nbacomparebot)
+
+[Sweetpotatonvenison](https://www.reddit.com/user/Sweetpotatonvenison) (Non-bot account I actually use reddit with and check for messages)
