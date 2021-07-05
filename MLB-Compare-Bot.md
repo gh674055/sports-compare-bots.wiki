@@ -14,8 +14,6 @@ Type| Explanation | Examples
 Series Game | Only grab certain playoff series games | series-game:7, series-game:1-4
 Elimination/Clinching/Winner Take All | Only grab elimination, clinching, or winner take all playoff games | elimination, clinching, winner-take-all, last 3 years elimination
 Ahead/Behind/Even In Series | Only playoff games the player's team was ahead, behind, or even in the series | ahead-in-series, behind-in-series, last 3 years even-in-series
-Stadium | Only include games played in a specific stadium. Stadium name will have to match what the MLB API has them as | stadium:(fenway park), 2012 stadium:(wrigley field)
-Time | Can have any comparison only include day or night games | day, 2016 night
 Team League | Can have any comparison only include playing for a certain league	| team-league:NL, 2010-2014 team-league:AL
 Opponent League	| Can have any comparison only include playing against a certain league	| opponent-league:NL, 2010-2014 opponent-league:AL
 Interleague/Intraleague	| Can have any comparison only include interleague or intraleague games	| Interleague, Intraleague
