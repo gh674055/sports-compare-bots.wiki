@@ -14,7 +14,6 @@ Type| Explanation | Examples
 Series Game | Only grab certain playoff series games | series-game:7, series-game:1-4
 Elimination/Clinching/Winner Take All | Only grab elimination, clinching, or winner take all playoff games | elimination, clinching, winner-take-all, last 3 years elimination
 Ahead/Behind/Even In Series | Only playoff games the player's team was ahead, behind, or even in the series | ahead-in-series, behind-in-series, last 3 years even-in-series
-Arena/Stadium | Only include games played in a specific arena. | stadium:(fenway park), 2012 arena:(nassau coliseum), stadium:(gillette)
 Time | Can have any comparison only include games based on time. Morning games are before noon eastern, early afternoon games before 3, late afternoon games before 6, night games after 6 | morning, early-afternoon, late-afternoon, night
 Team Conference | Can have any comparison only include playing for a certain league| team-conference:Eastern, 2010-2014 team-conference:Western
 Opponent Conference  | Can have any comparison only include playing against a certain conference | opponent-conference:Eastern, 2010-2014 opponent-conference:Western
