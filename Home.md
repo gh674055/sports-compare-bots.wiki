@@ -1,3 +1,5 @@
+This page is for information generic to all the comparison bots. For information specific to each bot check out the bot's wiki page
+
 # Format
 
 To start a comparison, make a comment on reddit or send a message to the bot in the following format:
