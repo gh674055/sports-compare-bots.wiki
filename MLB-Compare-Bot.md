@@ -49,4 +49,4 @@ Position | By default stats are brought up based on the position of the first du
 Special Stats | Along with the special stats mentioned on the main page, there are some specific to the MLB | show-statcast, show-run-support
 
 # Live Stats
-Stats brought back by the bot will update live before stats are posted to Baseball Reference. However this does not work with BRef specific stats (bWAR, DRS, WPA, etc) that I can't calculate myself. If you see an asterisk next to these stats it means there was a game in the comparison that BRef doesn't have yet, so these stats are not updated live.
+Stats brought back by the bot will update live before stats are posted to Baseball Reference. However this does not work with BRef specific stats (WAR, DRS, WPA, etc) that I can't calculate myself. If you see an asterisk next to these stats it means there was a game in the comparison that BRef doesn't have yet, so these stats are not updated live.
