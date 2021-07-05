@@ -10,8 +10,6 @@ To start a comparison, make a comment on reddit or send a message to the bot in 
 
 **!nhlcompare \<Players To Compare> [Query Options]**
 
-**!nbacompare \<Players To Compare> [Query Options]**
-
 # Players To Compare
 A comma separated list of players to include in the comparison, up to 20 players. This just uses Sports-Reference's search page, so anything that works on there should work with the bot.
 
@@ -29,7 +27,7 @@ These query options will work with any of the bots. Each bots own page will have
 Type| Explanation | Examples
 ---|---|----
 Career | The default comparison when there's no option provided, over the players entire career | career, (when there's no option provided)
-Season | Comparison over entire seasons or season ranges. For NHL/NBA this refers to the starting year of the season, so 2010 refers to the 2010-2011 season | 2019, 2010-2015
+Season | Comparison over entire seasons or season ranges. For NHL this refers to the starting year of the season, so 2010 refers to the 2010-2011 season | 2019, 2010-2015
 Season shortcuts | Shortcuts to grab first/last seasons | First 4 seasons, Last season, last year
 First/Last Seasons | Automatically compare all the players first/last X seasons, based on the player with the least amount of seasons | first-seasons, last-seasons
 Date | Comparison between a specific date range. Can use MIN or MAX/TODAY as shortcuts | 2019-11-03 TO 2019-12-01, MIN TO 2015-10-27, 2016-12-04 TO TODAY, 1976-12-09
@@ -41,7 +39,7 @@ Current Season Age | Includes seasons based on the age of the youngest player in
 Games | First or last games. By default career games, but can specify a specific season. Can also specify a range instead of first/last | First 200 games, Last 20 games, first 6 games 2012, games 50-100, games 50-100 reversed
 Starts | Can have any comparison only include starts, or only include non starts| starts, last 10 starts, first 20 games no starts
 First/Last Games | Automatically compare all the players first/last X games (or starts), based on the player with the least amount of games| first-games, last-games, first starts
-Playoffs | The default is to only show regular season stats, but you can get any comparison to only include playoff stats or include both playoffs and regular season stats combined asked. For NHL/NBA this now refers to the ending year of the season, so 2010 refers to playoffs of the 2009-2010 season | playoffs, 2019 playoffs, Last 20 games including playoffs
+Playoffs | The default is to only show regular season stats, but you can get any comparison to only include playoff stats or include both playoffs and regular season stats combined asked. For NHL this now refers to the ending year of the season, so 2010 refers to playoffs of the 2009-2010 season | playoffs, 2019 playoffs, Last 20 games including playoffs
 Playoff shortcuts| Shortcuts to only grab certain playoff rounds | World Series, Stanley Cup, Super Bowl, Conference Finals, First Round
 Series Game | Only grab certain playoff series games | series-game:7, series-game:1-4
 Location | Can have any comparison only be for home/away games| away, 2016 away, last 10 home starts
@@ -87,8 +85,6 @@ I don't have the bot looking for comments on all of reddit, just a specific list
 [nflcomparebot](https://www.reddit.com/user/nflcomparebot)
 
 [nhlcomparebot](https://www.reddit.com/user/nhlcomparebot)
-
-[nbacomparebot](https://www.reddit.com/user/nbacomparebot)
 
 [Sweetpotatonvenison](https://www.reddit.com/user/Sweetpotatonvenison) (Non-bot account I actually use reddit with and check for messages)
 
