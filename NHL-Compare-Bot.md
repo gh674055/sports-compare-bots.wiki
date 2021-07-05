@@ -29,7 +29,7 @@ Score | Splits based on the score/score margin at the time of the event	from the
 Strength | Splits based on player strength | 5v5, 5v3, 3v5, even-strength, power-play, short-handed, team-goalie-pulled, opponent-goalie-pulled
 Unassisted | How many unassisted goals a player has | Unassisted
 First/Last Minutes/Shots | Stats over a players first/last X minutes or shots | First 1000 minutes, last 100 shots
-First/Last Minutes/Shots | Shortcuts Perform the comparison based on whichever player has the least amount of minutes or shots | first-shots, last-minutes
+First/Last Minutes/Shots Shortcuts | Perform the comparison based on whichever player has the least amount of minutes or shots | first-shots, last-minutes
 On Ice With/Against | Stats when a player is on ice with certain teammates or against certain opponents | on-ice-with:(malkin), on-ice-against:(malkin)
 Assisted By/On | How often a player is assisted by another player, or how often they assist on another player | assisted-by:(mcdavid), assisted-on:(mcdavid)
 Points With | How often a player is involved on points with another player, either assists or goals | points-with:(mcdavid)
@@ -41,3 +41,6 @@ Special Stats | Along with the special stats mentioned on the main page, there a
 
 # Live Stats
 Stats brought back by the bot will update live before stats are posted to Hockey Reference/NHL.com. However this does not work with HRef specific stats (xGF, HD SV%, etc) that I can't calculate myself. If you see an asterisk next to these stats it means there was a game in the comparison that HRef doesn't have yet, so these stats are not updated live.
+
+# Stat Coverage
+90% of the data I pull back actually comes from nhl.com, not Hockey Reference. The only stats I use hockey reference for is xG/shot location data. The fancy query options that require shift report data (On Ice With/Against, Strength, etc.) will only start working in 2010.
