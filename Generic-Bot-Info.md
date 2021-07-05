@@ -1,10 +1,3 @@
-# Reddit Accounts
-[https://www.reddit.com/user/Sweetpotatonvenison/](Sweetpotatonvenison)
-[https://www.reddit.com/user/Sweetpotatonvenison/](Sweetpotatonvenison)
-[https://www.reddit.com/user/Sweetpotatonvenison/](Sweetpotatonvenison)
-[https://www.reddit.com/user/Sweetpotatonvenison/](Sweetpotatonvenison)
-
-
 # Format
 
 To start a comparison, make a comment on reddit or send a message to the bot in the following format:
@@ -84,3 +77,14 @@ I use my own sorting method when multiple players come back in a search. The two
 
 # Bot not working?
 I don't have the bot looking for comments on all of reddit, just a specific list of subs. If you want me to add a new sub just hit me up on reddit or open a issue
+
+# Reddit Accounts
+[https://www.reddit.com/user/mlbcomparebot/](mlbcomparebot)
+
+[https://www.reddit.com/user/nflcomparebot/](nflcomparebot)
+
+[https://www.reddit.com/user/nhlcomparebot/](nhlcomparebot)
+
+[https://www.reddit.com/user/nbacomparebot/](nbacomparebot)
+
+[https://www.reddit.com/user/Sweetpotatonvenison/](Sweetpotatonvenison) (Non-bot account I actually use reddit with and check for messages)
