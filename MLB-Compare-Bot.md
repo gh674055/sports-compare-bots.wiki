@@ -6,6 +6,8 @@ To start a comparison, make a comment on reddit or send a message to the bot in 
 
 **!mlbcompare \<Players To Compare> [Query Options]**
 
+Query options are optional, without them the comparison will be over each player's regular season career
+
 # MLB Specific Query Options
 These query options will only work with the MLB Compare Bot
 
