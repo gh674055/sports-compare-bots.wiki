@@ -6,12 +6,12 @@ To start a comparison, make a comment on reddit or send a message to the bot in 
 
 **!nflcompare \<Players To Compare> [Query Options]**
 
-# MLB Specific Query Options
+# NFL Specific Query Options
 These query options will only work with the MLB Compare Bot
 
 Type| Explanation | Examples
 ---|---|----
-Time | Can have any comparison only include games based on time. Morning games are before noon eastern, early afternoon games before 3, late afternoon games before 6, night games after 6 | morning, early-afternoon, late-afternoon, night
+Time | Can have any comparison only include games based on time. This uses the same time definitions PFR uses (before 12PM ET for morning, 12-3:30PM ET for early afternoon, 4-6:30PM ET for late afternoon, after 7PM ET for night) | morning, early-afternoon, late-afternoon, night
 Primetime | Can only include primetime games. I consider any games not on Sunday, any Sunday games not in the early or late afternoon, and any playoff games primetime	| primetime, last 6 primetime games
 Team Conference | Can have any comparison only include playing for a certain league| team-conference:Eastern, 2010-2014 team-conference:Western
 Opponent Conference  | Can have any comparison only include playing against a certain conference | opponent-conference:Eastern, 2010-2014 opponent-conference:Western
