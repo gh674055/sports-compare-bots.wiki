@@ -83,7 +83,7 @@ Command | Explanation | Resulting Image
 !nflcompare \<Brady, Peyton Manning, Rodgers>[home October-December] | How each QB did in home games from October to December | https://i.imgur.com/JOmEUkp.png
 !nhlcompare \<Crosby>[first round, second round, conference finals, stanley cup] | Crosby's splits across the 4 different playoff rounds | https://i.imgur.com/VjxaRVP.jpg
 !mlbcompare \<Trout, Bonds, Mantle>[tuesday night summer before age 30 not O:NYY] | How each player did in tuesday night summer games, before turning 30, excluding games against the Yankees because why not | https://i.imgur.com/3fhdFG3.png
-!nflcompare \<derrick henry, zeke elliot, dalvin cook>[stat:YDS=100 show-record] | Each RBs stats in games they rushed for 100+ yards, including team record | https://i.imgur.com/5DXN0PT.png
+!nflcompare \<derrick henry, zeke elliot, dalvin cook>[stat:YDS=100 show-record] | Each RBs stats in games they rushed for 100+ yards, including team record | https://i.imgur.com/X52WBSM.png
 !nhlcompare \<lundqvist, price, fluery, luongo>[first 10 elimination games] | Each goalies stats in their first 10 elimination games | https://i.imgur.com/Tf92PfZ.png
 
 # Search Results
