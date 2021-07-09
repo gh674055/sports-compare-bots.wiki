@@ -77,14 +77,14 @@ Special Stats | Some stats are hidden by default, but can be configured to be sh
 Escaping | Certain reserved characters, most notably "+", must be escaped with a backslash if they appear in the option. Reddit will hide the backslash so don't freak out if its missing from your comment | stat:wRC\\+:200
 
 # Examples
-Command | Explanation
----|---
-!mlbcompare \<Kershaw, Verlander, Scherzer>[2016-now playoff starts] | How each pitcher did in playoff starts, from 2016 to now
-!nflcompare \<Brady, Peyton Manning, Rodgers>[home October-December] | How each QB did in home games from October to December
-!nhlcompare \<Crosby>[first round, second round, conference finals, stanley cup] | Crosby's splits across the 4 different playoff rounds
-!mlbcompare \<Trout, Bonds, Mantle>[tuesday night summer before age 30 not O:NYY] | How each player did in tuesday night summer games, before turning 30, excluding games against the Yankees because why not
-!nflcompare \<derrick henry, zeke elliot, dalvin cook>[stat:YDS=100 show-record] | Each RBs stats in games they rushed over 100 yards, including team record
-!nhlcompare \<lundqvist, price, fluery, luongo>[first 10 elimination games] | Each goalies stats in their first 10 elimination games
+Command | Explanation | Resulting Image
+---|---|---
+!mlbcompare \<Kershaw, Verlander, Scherzer>[2016-now playoff starts] | How each pitcher did in playoff starts, from 2016 to now | https://i.imgur.com/GXNxWRr.png
+!nflcompare \<Brady, Peyton Manning, Rodgers>[home October-December] | How each QB did in home games from October to December | https://i.imgur.com/JOmEUkp.png
+!nhlcompare \<Crosby>[first round, second round, conference finals, stanley cup] | Crosby's splits across the 4 different playoff rounds | https://i.imgur.com/VjxaRVP.jpg
+!mlbcompare \<Trout, Bonds, Mantle>[tuesday night summer before age 30 not O:NYY] | How each player did in tuesday night summer games, before turning 30, excluding games against the Yankees because why not | https://i.imgur.com/3fhdFG3.png
+!nflcompare \<derrick henry, zeke elliot, dalvin cook>[stat:YDS=100 show-record] | Each RBs stats in games they rushed for 100+ yards, including team record | https://i.imgur.com/5DXN0PT.png
+!nhlcompare \<lundqvist, price, fluery, luongo>[first 10 elimination games] | Each goalies stats in their first 10 elimination games | https://i.imgur.com/Tf92PfZ.png
 
 # Search Results
 I use my own sorting method when multiple players come back in a search. The two biggest factors are if a player is currently active or made the HOF, however it also takes into account making all star games/pro bowls, career length, etc. If the comparison isn't bringing back the right players, usually you can get the right one by specifying a full name (William Michael Smith vs William Dills Smith). In even rarer cases where full names are exactly the same, you can use Sports Reference IDs (ahose01 vs ahose02).
