@@ -6,6 +6,8 @@ To start a comparison, make a comment on reddit or send a message to the bot in 
 
 **!nhlcompare \<Players To Compare> [Query Options]**
 
+Query options are optional, without them the comparison will be over each player's regular season career
+
 # NHL Specific Query Options
 These query options will only work with the NHL Compare Bot
 
