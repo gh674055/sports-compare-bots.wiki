@@ -7,7 +7,7 @@ To start a comparison, make a comment on reddit or send a message to the bot in 
 **!nhlcompare \<Players To Compare> [Query Options]**
 
 # NHL Specific Query Options
-These query options will only work with the MLB Compare Bot
+These query options will only work with the NHL Compare Bot
 
 Type| Explanation | Examples
 ---|---|----
