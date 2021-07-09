@@ -80,7 +80,7 @@ Escaping | Certain reserved characters, most notably "+", must be escaped with a
 Command | Explanation
 ---|---
 !mlbcompare \<Kershaw, Verlander, Scherzer>[2016-now playoff starts] | How each pitcher did in playoff starts, from 2016 to now
-!nflcompare \<Brady, Peyton Manning, Rodgers>[home November-December] | How each QB did in home games from November to December
+!nflcompare \<Brady, Peyton Manning, Rodgers>[home October-December] | How each QB did in home games from October to December
 !nhlcompare \<Crosby>[first round, second round, conference finals, stanley cup] | Crosby's splits across the 4 different playoff rounds
 !mlbcompare \<Trout, Bonds, Mantle>[tuesday night summer before age 30 not O:NYY] | How each player did in tuesday night summer games, before turning 30, excluding games against the Yankees because why not
 !nflcompare \<derrick henry, zeke elliot, dalvin cook>[stat:YDS=100 show-record] | Each RBs stats in games they rushed over 100 yards, including team record
