@@ -42,6 +42,8 @@ First/Last Games | Automatically compare all the players first/last X games (or 
 Playoffs | The default is to only show regular season stats, but you can get any comparison to only include playoff stats or include both playoffs and regular season stats combined asked. For NHL this now refers to the ending year of the season, so 2010 refers to playoffs of the 2009-2010 season | playoffs, 2019 playoffs, Last 20 games including playoffs
 Playoff shortcuts| Shortcuts to only grab certain playoff rounds | World Series, Stanley Cup, Super Bowl, Conference Finals, First Round
 Series Game | Only grab certain playoff series games | series-game:7, series-game:1-4
+Elimination/Clinching/Winner Take All | Only grab elimination, clinching, or winner take all playoff games | elimination, clinching, elimination-or-clinching, winner-take-all, last 3 years elimination
+Ahead/Behind/Even In Series | Only playoff games the player's team was ahead, behind, or even in the series | ahead-in-series, behind-in-series, last 3 years even-in-series
 Location | Can have any comparison only be for home/away games| away, 2016 away, last 10 home starts
 Arena/Stadium | Only include games played in a specific arena. | stadium:(fenway park), 2012 arena:(nassau coliseum), stadium:(gillette)
 Team | Can have any comparison only include while playing for a specific team, or a combo of em. Based on the abbreviations used by Sports Reference | T:NYY, 2018 T:NYR-WSH
