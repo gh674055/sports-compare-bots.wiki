@@ -10,6 +10,8 @@ To start a comparison, make a comment on reddit or send a message to the bot in 
 
 **!nhlcompare \<Players To Compare> [Query Options]**
 
+Query options are optional, without them the comparison will be over each player's regular season career
+
 # Players To Compare
 A comma separated list of players to include in the comparison, up to 20 players. This just uses Sports-Reference's search page, so anything that works on there should work with the bot.
 
