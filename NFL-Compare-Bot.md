@@ -7,7 +7,7 @@ To start a comparison, make a comment on reddit or send a message to the bot in 
 **!nflcompare \<Players To Compare> [Query Options]**
 
 # NFL Specific Query Options
-These query options will only work with the MLB Compare Bot
+These query options will only work with the NFL Compare Bot
 
 Type| Explanation | Examples
 ---|---|----
