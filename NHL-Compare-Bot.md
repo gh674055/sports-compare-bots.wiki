@@ -42,3 +42,5 @@ Stats brought back by the bot will update live before stats are posted to Hockey
 
 # Stat Coverage
 90% of the data I pull back actually comes from nhl.com, not Hockey Reference. The only stats I use hockey reference for is xG/scoring chance data. The fancy query options that require shift report data (On Ice With/Against, Strength, etc.) will only start working in 2010.
+
+For some of the Hockey Reference goalie stats (GSAA, GA-, adjGAA) sometimes I will get different numbers than Hockey Reference. Half the time I have no idea what they are doing for stats like GSAA, often times the career number is nowhere near just adding up the individual season numbers.
