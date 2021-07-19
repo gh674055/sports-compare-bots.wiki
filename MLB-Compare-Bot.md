@@ -41,7 +41,7 @@ Playing condition | Condition/weather related splits, based on the weather at ga
 Detailed Location | More location related splits | country:(Japan), state:CA, city:(new york), time-zone:EDT
 Caught By | Pitcher splits based on the catcher | caught-by:(gary sanchez), caught-by:(higgy)
 Umpire | Splits based on the umpire or home plate umpire | umpire:(Joe West), home-plate-umpire:(Joe West)
-Pitch Type | Splits based on pitch type | fastball, breaking, offspeed, four-seam-fastball, sinker, curveball, knuckle-ball
+Pitch Type | Splits based on pitch type | fastball, breaking, offspeed, four-seam, curveball, knuckle-ball
 Statcast | Query options related to statcast data | pitch-speed:100, pitch-spin:min-2300, exit-velocity:100, hit-distance:400, launch-angle:10-15
 Opponent Standings/Runs/Runs Allowed Ranking | Can only include games against teams that had a top standings, runs, or runs allowed ranking at the end of the season. Can also reverse the ranking to bring back the worst teams | opponent-standings-rank:10, opponent-runs-rank:5-15, opponent-runs-allowed-rank:3-5, opponent-standings-rank:10:reverse
 Opponent wRC+/ERA- Ranking | The same ranking can be done for wRC+ or ERA-. The "+" in wRC+ must be escaped | opponent-wrc\+-rank:10, opponent-era--rank:3-5, opponent-wrc\+-rank:5:reverse
