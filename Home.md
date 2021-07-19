@@ -52,7 +52,8 @@ Team | Can have any comparison only include while playing for a specific team, o
 Opponent | Can have any comparison only include against a specific opponent or a combo of em. Based on the abbreviations used by Sports Reference | O:NYY, 2018 O:NYR-WSH
 Rookie | Can have any comparison only include games the player was rookie-eligible | Rookie
 First/Second half | Can have any comparison only include the first or second half of seasons. For seasons with an all star game the date of the game determines first/second half. For seasons without an all star game (or any NFL season), the season is just cut in half to determine first/second half | First-half, second-half, 2017 first-half
-Number | Only include when a player was wearing certain number(s). The NFL bot won't be able to handle if a player wore multiple numbers in the same season for the same team | number:4, number:5-9
+Season Number | Only include seasons when a player was wearing certain number(s) | number:4, number:5-9, season-number:4
+Game Number | Only include games when a player was wearing certain number(s). This is only useful if a player wore different numbers for a team during the same season, and is much slower than season number. Will not work for NFL | game-number:4, game-number:5-9
 Stat | Can have any comparison only include games where a player had a certain stat value, or multiple. Will work with any stat you see in the comparison | Stat:HR, Stat:PIM=2, Stat:TD=2-4
 Max Stat | Can find the game, week, month, or season where the player had the max value for a stat. For example find the best 5 season stretch in terms of batting average a player had, best 10 game stretch in terms of goals, etc. Can also do "Min-Stat" for the worst stretch. | Max-Stat:AVG:Seasons~5, Max-Stat:G:Games~10
 Max Streak | Can find the longest game or season streak where a player had a certain value for a stat | Max-Streak:HR, Max-Streak:G=2
