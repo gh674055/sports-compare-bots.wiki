@@ -46,3 +46,14 @@ Stats brought back by the bot will update live before stats are posted to Hockey
 Hockey Reference doesn't calculate adjusted skater stats on a game by game basis or in the playoffs, so I do take some liberties when calculating them myself. I do include the scoring era adjustment and the roster size adjustment, but I don't include the season length adjustment. I feel it doesn't make sense to include that unless you are covering full seasons.
 
 For some of the Hockey Reference goalie stats (GSAA, GA-, adjGAA) sometimes I will get different numbers than Hockey Reference. Half the time I have no idea what they are doing for stats like GSAA, often times the career number is nowhere near just adding up the individual season numbers. Typically these numbers end up matching up with sites like Natural Stat Trick, they always calculate GSAA by adding up the individual seasons
+
+Play by play data
+Features that require play by play data (on-ice stats, stats by period/score/time remaining, etc.) are handled much differently than standard features. Data is manually compiled from the NHL API HTML reports instead of directly from the NHL. Because of this there are a few things to keep an eye on
+
+* Play by play features will only start working in 1979
+* Stats that require on-ice goal data will only start working in 2000 (+/-, GF/GA, etc.)
+* Shot and faceoff related stats will only start working in 2003
+* Takeaways, giveaways, hits, and blocks will only start working in 2005
+* The rest of the on-ice data will start working in 2007 (CF/CA, PDO, etc)
+* TOI/Shift related data will only start working in 2010
+* TOI data will often be slightly different than what you see on other sites like Natural Stat Trick. Often times the HTML Shift reports will have "bad data", and each site seems to have their own way to try to fix the data up. I try my best here but NST definitely does it better. Usually this is only a couple second differences
