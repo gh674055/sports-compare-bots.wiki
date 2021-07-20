@@ -47,7 +47,7 @@ Hockey Reference doesn't calculate adjusted skater stats on a game by game basis
 
 For some of the Hockey Reference goalie stats (GSAA, GA-, adjGAA) sometimes I will get different numbers than Hockey Reference. Half the time I have no idea what they are doing for stats like GSAA, often times the career number is nowhere near just adding up the individual season numbers. Typically these numbers end up matching up with sites like Natural Stat Trick, they always calculate GSAA by adding up the individual seasons
 
-Play by play data
+# Play by play data
 Features that require play by play data (on-ice stats, stats by period/score/time remaining, etc.) are handled much differently than standard features. Data is manually compiled from the NHL API HTML reports instead of directly from the NHL. Because of this there are a few things to keep an eye on
 
 * Play by play features will only start working in 1979
