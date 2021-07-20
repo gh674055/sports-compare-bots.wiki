@@ -22,6 +22,7 @@ Team Division | Can have any comparison only include playing a certain division	
 Opponent Division | Can have any comparison only include playing against a certain division | opponent-division:NL-East, 2010-2014 opponent-divsion:AL-West
 Interdivision/Intradivision | Can have any comparison only include interdivision or intradivision games	| Interdivision, Intradivision
 Batter Against | Batter stats against a specific pitcher | batting-against:(kershaw), 2021 batting-against:(cole)
+Pitching Against | Pitching stats against a specific batter | pitching-against:(trout), 2021 pitching-against:(betts)
 First/Last Plate Appearances/Innings Pitched | See a players stats over their first/last plate appearances, at bats, innings pitched, batters faced, or pitches thrown | first 1000 plate-appearances, last 2000 at-bats, first 100 innings, last 500 batters-faced, first 500 pitches
 First/Last Plate Appearances/Innings Pitched Shortcuts | Perform the comparison based on whichever player has the least amount of plate appearances, innings pitched, etc. | first-plate-appearances, last-innings, first-pitches
 Platoon | Platoon splits | facing-righty, facing-lefty, batting-righty, pitching-lefty
