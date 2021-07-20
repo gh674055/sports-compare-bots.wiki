@@ -53,7 +53,7 @@ Special Stats | Along with the special stats mentioned on the main page, there a
 # Examples
 Command | Explanation | Resulting Image
 ---|---|---
-!mlbcompare \<Trout>[risp outs:2 inning:7th-max score-margin:-1-1] | Trout's stats with RISP and 2 outs, from the 7th inning on, in a one run game | https://i.imgur.com/GXNxWRr.png
+!mlbcompare \<Trout>[tying-on-base outs:2 inning:7th-max] | Trout's stats with 2 outs and the game tying runner on base, from the 7th inning on | https://i.imgur.com/GXNxWRr.png
 !nflcompare \<Machado, Tatis Jr>[T:SDP batting-against:(Bauer)] | Machado and Tatis Jr's stats facing Bauer, only games they played for the Padres | https://i.imgur.com/JOmEUkp.png
 !nhlcompare \<Acuna Jr>[leading-off-game first-pitch] | Acuna's stats on the first pitch of the game | https://i.imgur.com/VjxaRVP.jpg
 !mlbcompare \<Gerrit Cole>[caught-by:(gary sanchez) opponent-wrc\\+-rank:10, not caught-by:(gary sanches) opponent-wrc\\+-rank:10] | Cole's splits being caught by Gary vs not being caught by Gary, only including games against offenses that finished top 10 in wRC+| https://i.imgur.com/3fhdFG3.png
