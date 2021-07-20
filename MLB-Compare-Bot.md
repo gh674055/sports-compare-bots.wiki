@@ -59,3 +59,10 @@ Stats brought back by the bot will update live before stats are posted to Baseba
 FanGraphs specific stats (wRC+, ERA-/FIP-, etc.) are calculated manually using the constants/park factors FanGraphs makes publicly available [here](https://www.fangraphs.com/guts.aspx). Since these values are rounded, it is possible for the calculations to be different than what FanGraphs calculates with the accurate values. This should only lead to +/-1 differences outside of comparisons over very small ranges
 
 With the Statcast stats for some reason the numbers that come back from the MLB API can be slightly different than what they appear on Baseball Savant (although in 2015 they are often really different). The bot will sometimes show different numbers than Baseball Savant because of this. My hunch is the MLB API shows the "original" data while Baseball Savant gets the updated data when there's a correction.
+
+# Play by play data
+
+Features that require play by play data (batter vs pitcher stats, stats by count/inning/men on base, etc.) are handled much differently than standard features. These are pulled from the MLB API instead of Baseball Reference. Because of this there are a few things to keep an eye on
+* Play by play data only appears on MLB.com starting in 1974
+* Pitch data starts appearing around 1988, however early on there are occasionally games that are missing the data. These games are often different than the ones missing on Baseball Reference, so early on you'll often get different numbers than them
+* For pitchers and runs scored, I count based on the state of the game at the time the run ends up scoring. Meaning if a batter gets on base on an 0-2 count, but ends up scoring on a 3-0 count, this will go against the pitchers 3-0 count stats. Baseball Reference appears to do this for some of their splits, but others they base it on the game state at the time the runner reached based. I will always based it on the state when the run scores
