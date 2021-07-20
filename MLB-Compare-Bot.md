@@ -57,7 +57,7 @@ Command | Explanation | Resulting Image
 !nflcompare \<Machado, Tatis Jr>[T:SDP batting-against:(Bauer)] | Machado and Tatis Jr's stats facing Bauer, only games they played for the Padres | https://i.imgur.com/JOmEUkp.png
 !nhlcompare \<Acuna Jr>[leading-off-game first-pitch] | Acuna's stats on the first pitch of the game | https://i.imgur.com/VjxaRVP.jpg
 !mlbcompare \<Gerrit Cole>[caught-by:(gary sanchez) opponent-wrc\\+-rank:10, not caught-by:(gary sanches) opponent-wrc\\+-rank:10] | Cole's splits being caught by Gary vs not being caught by Gary, only including games against offenses that finished top 10 in wRC+| https://i.imgur.com/3fhdFG3.png
-!mlbcompare <soto, acuna jr, tatis jr>[2021 fastball pitch-speed:95] | Each player's stats against 95+ MPH fastballs | https://i.imgur.com/3fhdFG3.png
+!mlbcompare <soto, acuna jr, tatis jr>[2021 fastball pitch-speed:95] | Each player's stats against 95+ MPH fastballs in 2021 | https://i.imgur.com/3fhdFG3.png
 
 # Live Stats
 Stats brought back by the bot will update live before stats are posted to Baseball Reference. However this does not work with BRef specific stats (WAR, DRS, WPA, etc) that I can't calculate myself. If you see an asterisk next to these stats it means there was a game in the comparison that BRef doesn't have yet, so these stats are not updated live.
