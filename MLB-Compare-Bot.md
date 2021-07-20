@@ -50,6 +50,15 @@ Save Situation | Only include games the player entered in a save situation or no
 Position | By default stats are brought up based on the position of the first dude, but you override this by putting "batting" or "pitching" anywhere in the query | batting, 2010 to 2019 pitching
 Special Stats | Along with the special stats mentioned on the main page, there are some specific to the MLB | show-statcast, show-run-support
 
+# Examples
+Command | Explanation | Resulting Image
+---|---|---
+!mlbcompare \<Trout>[risp outs:2 inning:7th-max score-margin:-1-1] | Trout's stats with RISP and 2 outs, from the 7th inning on, in a one run game | https://i.imgur.com/GXNxWRr.png
+!nflcompare \<Machado, Tatis Jr>[T:SDP batting-against:(Bauer)] | Machado and Tatis Jr's stats facing Bauer, only games they played for the Padres | https://i.imgur.com/JOmEUkp.png
+!nhlcompare \<Acuna Jr>[leading-off-game first-pitch] | Acuna's stats on the first pitch of the game | https://i.imgur.com/VjxaRVP.jpg
+!mlbcompare \<Gerrit Cole>[caught-by:(gary sanchez) opponent-wrc\\+-rank:10, not caught-by:(gary sanches) opponent-wrc\\+-rank:10] | Cole's splits being caught by Gary vs not being caught by Gary, only including games against offenses that finished top 10 in wRC+| https://i.imgur.com/3fhdFG3.png
+!mlbcompare <soto, acuna jr, tatis jr>[2021 fastball pitch-speed:95] | Each player's stats against 95+ MPH fastballs | https://i.imgur.com/3fhdFG3.png
+
 # Live Stats
 Stats brought back by the bot will update live before stats are posted to Baseball Reference. However this does not work with BRef specific stats (WAR, DRS, WPA, etc) that I can't calculate myself. If you see an asterisk next to these stats it means there was a game in the comparison that BRef doesn't have yet, so these stats are not updated live.
 
