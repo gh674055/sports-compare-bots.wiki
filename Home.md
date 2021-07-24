@@ -1,9 +1,5 @@
 This page is for information generic to all the comparison bots. For information specific to each bot check out the bot's wiki page
 
-# Bot not responding?
-
-For some reason reddit started rate limiting these bots pretty hard, hopefully just a temporary bug. **In the meantime you might wanna send the bot a DM instead of making a comment**, from what I've seen those aren't getting rate limited. Otherwise you might be waiting around a while 
-
 # Format
 
 To start a comparison, make a comment on reddit or send a message to the bot in the following format:
