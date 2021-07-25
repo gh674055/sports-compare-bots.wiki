@@ -63,8 +63,8 @@ Playing with | Can have any comparison only include playing with a specific play
 Playing against | Can have any comparison only include playing against a specific player.  You can also use "starting-against" to only include games both players started | playing-against:(mike trout), starting-against:(lundqvist)
 Game | Can have any comparison only include a specific season game or game range. | Game:1-8, 2015 Game:7, 2018 Gm:6-10
 Career Game | Can have any comparison only include a specific career game or career game range. | Career-Game:7, Cg:50-100
-Days Rest | Can have any comparison only include a games where a player had a specific amount of days rest, or a range of days rest. | 2015 Days-Rest:7, 2018 Dr:6-10, Days-Rest:1-8
-Days/Games In A Row | Can have any comparison only include games where a player played a specific amount of days/games in a row, including the given game. Can provided a range of days/games | 2015 Days-In-A-Row:3, 2018 Games-In-A-Row:2-4, Games-In-A-Row:1-3
+Days/Games/Starts Rest | Can have any comparison only include a games where a player had a specific amount of days/games/starts rest. | 2015 Days-Rest:7, 2018 games-rest:6-10, starts-rest:1-8
+Days/Games/Starts In A Row | Can have any comparison only include games where a player played a specific amount of days/games/starts in a row, including the given game | 2015 Days-In-A-Row:3, 2018 Games-In-A-Row:2-4, Starts-In-A-Row:1-3
 Result | Can have any comparison only include games the player won/lost/tied | Win, 2018 Loss, Tie
 Month | Can have any comparison only include during a specific month, or a combo of em | December, 2018 June-July
 Temperate Season | Can have any comparison only include during a season. This is determined by the equinox/solstice days of that year | summer, winter, fall, spring
