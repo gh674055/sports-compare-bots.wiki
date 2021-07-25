@@ -25,7 +25,7 @@ Batter Against | Batter stats against a specific pitcher | batting-against:(kers
 Pitching Against | Pitching stats against a specific batter | pitching-against:(trout), 2021 pitching-against:(betts)
 First/Last Plate Appearances/Innings Pitched | See a players stats over their first/last plate appearances, at bats, innings pitched, batters faced, or pitches thrown | first 1000 plate-appearances, last 2000 at-bats, first 100 innings, last 500 batters-faced, first 500 pitches
 First/Last Plate Appearances/Innings Pitched Shortcuts | Perform the comparison based on whichever player has the least amount of plate appearances, innings pitched, etc. | first-plate-appearances, last-innings, first-pitches
-Platoon | Platoon splits | facing-righty, facing-lefty, batting-righty, pitching-lefty
+Platoon | Platoon splits. Note that this can get messed up in the rare case a batter/pitcher is pulled mid at bat | facing-righty, facing-lefty, batting-righty, pitching-lefty
 Position | Splits by position | position:2B, position:7-9, pinch-hitting
 Inning | Splits by inning | inning:1st, inning:7-9, extra-innings, last-inning
 Leading Off | Stats when leading off any inning, leading off the game (either top or bottom of the first), or leading off the whole game (top of first only) | leading-off-inning, leading-off-game, leading-off-whole-game
