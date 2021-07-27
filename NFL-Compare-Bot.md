@@ -39,7 +39,7 @@ Position | By default stats are brought up based on the position of the first du
 Fantasy	| Fantasy stats are shown by default on some subs, but hidden by default on others. You can override this behavior with an option | fantasy, not fantasy
 
 # Examples
-Examples of stuff that only works with the MLB Compare Bot. Generic example can be found on the main page
+Examples of stuff that only works with the NFL Compare Bot. Generic example can be found on the main page
 Command | Explanation | Resulting Image
 ---|---|---
 !nflcompare \<Kirk Cousins, Dak Prescott>[primetime current-winning-opponent] | Kirk's and Dak's stats in primetime games against teams with a winning record going into the game |  https://i.imgur.com/mq0Ucdv.png
