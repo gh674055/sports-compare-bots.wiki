@@ -51,7 +51,7 @@ Position | By default stats are brought up based on the position of the first du
 Special Stats | Along with the special stats mentioned on the main page, there are some specific to the MLB | show-statcast, show-run-support
 
 # Examples
-Examples of stuff that only works with the NFL Compare Bot. Generic example can be found on the main page
+Examples of stuff that only works with the MLB Compare Bot. Generic example can be found on the main page
 Command | Explanation | Resulting Image
 ---|---|---
 !mlbcompare \<Trout>[tying-on-base outs:2 inning:7th-max] | Trout's stats with 2 outs and the game tying runner on base, from the 7th inning on | https://i.imgur.com/xkzvebh.png
