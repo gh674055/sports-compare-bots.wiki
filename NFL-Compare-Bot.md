@@ -44,7 +44,7 @@ Command | Explanation | Resulting Image
 ---|---|---
 !nflcompare \<Kirk Cousins, Dak Prescott>[primetime current-winning-opponent] | Kirk's and Dak's stats in primetime games against teams with a winning record going into the game |  https://i.imgur.com/mq0Ucdv.png
 !nflcompare \<Brady>[intradivision temperature:min-31] | Brady's stats in games below freezing against his own division | https://i.imgur.com/GDQNegN.png
-!nflcompare \<Rodgers, Brees, Peyton Manning>[opponent-any/a-rank:5 underdog] | Stats against top 5 defenses by ANY/A, in games the players team was the underdog | https://i.imgur.com/0kAw9XK.png
+!nflcompare \<Rodgers, Brees, Peyton Manning>[opponent-any/a-allowed-rank:5 underdog] | Stats against top 5 defenses by ANY/A, in games the players team was the underdog | https://i.imgur.com/cdIW000.png
 !nflcompare \<Henry, Kamara, Dalvin Cook>[opponent-fantasy-rb-rank:10] | Stats vs top 10 fantasy defenses against RBs | https://i.imgur.com/ZKUsPgM.jpg
 
 # Stat Coverage
