@@ -38,6 +38,15 @@ Spread | How a player does facing a certain spread (+ for underdog, - for favore
 Position | By default stats are brought up based on the position of the first dude, but you override this by putting the PFR position you want anywhere in the query | WR, 2010 to 2019 QB
 Fantasy	| Fantasy stats are shown by default on some subs, but hidden by default on others. You can override this behavior with an option | fantasy, not fantasy
 
+# Examples
+Examples of stuff that only works with the MLB Compare Bot. Generic example can be found on the main page
+Command | Explanation | Resulting Image
+---|---|---
+!nflcompare \<Kirk Cousins, Dak Prescott>[primetime current-winning-opponent] | Kirk's and Dak's stats in primetime games against teams with a winning record going into the game |  https://i.imgur.com/mq0Ucdv.png
+!nflcompare \<Brady>[intradivision temperature:min-31] | Brady's stats in games below freezing against his own division | https://i.imgur.com/GDQNegN.png
+!nflcompare \<Rodgers, Brees, Peyton Manning>[opponent-any/a-rank:5 underdog] | Stats against top 5 defenses by ANY/A, in games the players team was the underdog | https://i.imgur.com/0kAw9XK.png
+!nflcompare \<Henry, Kamara, Dalvin Cook>[opponent-fantasy-rb-rank:10] | Stats vs top 10 fantasy defenses against RBs | https://i.imgur.com/ZKUsPgM.jpg
+
 # Stat Coverage
 All of the data for the bot comes from Pro Football Reference. Because of this stats will not update until they are posted to PRef, which is usually the morning after games.
 
