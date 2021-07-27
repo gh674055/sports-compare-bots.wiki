@@ -35,7 +35,17 @@ Faceoff Against | Faceoff stats against a specific opponent | faceoff-against:(c
 Shot On | Skater stats shooting against a specific goalie | shot-on:(price), 2020 shot-on:(helle)
 Winning/Losing/Playoff Opponents | Can only include games against teams that ended up having a winning record, losing record, or made the playoffs at the end of the season | winning-opponents, losing-opponents, 2010-2014 playoff-opponents
 Opponent Standings/Goals/Goals Allowed Ranking | Can only include games against teams that had a top standings, goals, or goals allowed ranking at the end of the season. Can also be reversed to bring back the worst teams | opponent-standings-rank:10, opponent-goals-rank:5-10, opponent-goals-allowed-rank:5-15, opponent-standings-rank:10:reverse
-Special Stats | Along with the special stats mentioned on the main page, there are some specific to the MLB | show-advaned, show-star
+Special Stats | Along with the special stats mentioned on the main page, there are some specific to the MLB | show-advanced, show-star
+
+# Examples
+Examples of stuff that only works with the MLB Compare Bot. Generic example can be found on the main page
+Command | Explanation | Resulting Image
+---|---|---
+!nhlcompare \<Crosby + Malkin + Letang, Toews + Kane + Keith>[2015-2017 on-ice-with overtime 3v3] | Each trios stats on ice together during 3v3 overtime from 2015-2017 | https://i.imgur.com/oBIDf0E.jpg
+!nhlcompare \<Machado, Tatis Jr>[T:SDP batting-against:(Bauer)] | Machado and Tatis Jr's stats facing Bauer, only games they played for the Padres | https://i.imgur.com/8gP3Bhq.png
+!nhlcompare \<Acuna Jr>[leading-off-game first-pitch] | Acuna's stats on the first pitch of the game | https://i.imgur.com/7SUTtFO.png
+!nhlcompare \<Gerrit Cole>[T:NYY caught-by:(gary sanchez) opponent-wrc\\+-rank:10, T:NYY not caught-by:(gary sanchez) opponent-wrc\\+-rank:10] | Cole's splits being caught by Gary vs not being caught by Gary, only including games as a yankee against offenses that finished top 10 in wRC+| https://i.imgur.com/GgEyBkM.png
+!nhlcompare <soto, acuna jr, tatis jr>[2021 fastball pitch-speed:95] | Each player's stats against 95+ MPH fastballs in 2021 | https://i.imgur.com/m0Ux1Wi.png
 
 # Live Stats
 Stats brought back by the bot will update live before stats are posted to Hockey Reference/NHL.com. However this does not work with HRef specific stats (xGF, HD SV%, etc) that I can't calculate myself. If you see an asterisk next to these stats it means there was a game in the comparison that HRef doesn't have yet, so these stats are not updated live.
@@ -57,3 +67,4 @@ Features that require play by play data (on-ice stats, stats by period/score/tim
 * The rest of the on-ice data will start working in 2007 (CF/CA, PDO, etc)
 * TOI/Shift related data will only start working in 2010
 * TOI data will often be slightly different than what you see on other sites like Natural Stat Trick. Often times the HTML Shift reports will have "bad data", and each site seems to have their own way to try to fix the data up. I try my best here but NST definitely does it better. Usually this is only a couple second differences
+* Will be significantly slower than normal features
