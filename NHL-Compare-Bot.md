@@ -41,11 +41,11 @@ Special Stats | Along with the special stats mentioned on the main page, there a
 Examples of stuff that only works with the MLB Compare Bot. Generic example can be found on the main page
 Command | Explanation | Resulting Image
 ---|---|---
-!nhlcompare \<Crosby + Malkin + Letang, Toews + Kane + Keith>[2015-2017 on-ice-with overtime 3v3] | Each trios stats on ice together during 3v3 overtime from 2015-2017 | https://i.imgur.com/oBIDf0E.jpg
-!nhlcompare \<Machado, Tatis Jr>[T:SDP batting-against:(Bauer)] | Machado and Tatis Jr's stats facing Bauer, only games they played for the Padres | https://i.imgur.com/8gP3Bhq.png
-!nhlcompare \<Acuna Jr>[leading-off-game first-pitch] | Acuna's stats on the first pitch of the game | https://i.imgur.com/7SUTtFO.png
-!nhlcompare \<Gerrit Cole>[T:NYY caught-by:(gary sanchez) opponent-wrc\\+-rank:10, T:NYY not caught-by:(gary sanchez) opponent-wrc\\+-rank:10] | Cole's splits being caught by Gary vs not being caught by Gary, only including games as a yankee against offenses that finished top 10 in wRC+| https://i.imgur.com/GgEyBkM.png
-!nhlcompare <soto, acuna jr, tatis jr>[2021 fastball pitch-speed:95] | Each player's stats against 95+ MPH fastballs in 2021 | https://i.imgur.com/m0Ux1Wi.png
+!nhlcompare \<McDavid, Matthews, Mackinnon>[2021 third-period score-margin:-1-1] | Each players stats during the third period of 1 goal games | https://i.imgur.com/HIpbbuS.jpg
+!nhlcompare \<Bergeron + Marchand + Pastrnak, Landeskog + MacKinnon + Rantanen>[2017-2021 on-ice-with 5v5] | Each lines 5v5 stats on ice together | https://i.imgur.com/BLcVrBf.jpg
+!nhlcompare \<Auston Matthews>[2021 playoffs O:MTL on-ice-against:(danault), 2021 playoffs O:MTL not on-ice-against:(danault)] | Matthews playoff stats against the Canadians, with Danault on the ice vs Danault off the ice | https://i.imgur.com/Bjj1dQx.png
+!nhlcompare \<Mcdavid, draisaitl>[assisted-on home] | How often Mcdavid and Drai have assisted on eachothers home goals | https://i.imgur.com/8UrUHrD.png
+!nhlcompare <Ovechkin>[shot-on:(Lundqvist) arena:(madison square garden)] | Ovi's stats shooting on Lundqvist at MSG | https://i.imgur.com/69mLz2v.png
 
 # Live Stats
 Stats brought back by the bot will update live before stats are posted to Hockey Reference/NHL.com. However this does not work with HRef specific stats (xGF, HD SV%, etc) that I can't calculate myself. If you see an asterisk next to these stats it means there was a game in the comparison that HRef doesn't have yet, so these stats are not updated live.
