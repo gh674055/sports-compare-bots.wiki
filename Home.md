@@ -97,9 +97,6 @@ I use my own sorting method when multiple players come back in a search. The two
 # Bot not working?
 I don't have the bot looking for comments on all of reddit, just a specific list of subs. If you want me to add a new sub just hit me up on reddit or open a issue
 
-# Bot getting rate limited?
-Reddit appears to have made a change so that bots that aren't approved users can only comment once per 10 minutes. I was hoping this was temporary but it seems to be a purposeful change to fight bot spam.
-
 So if you're seeing this happen on a sub, you can try getting a mod to add the bot to the approved users list. I've gotten this done on r/nfl and r/hockey already but I can't reach out for every sub.
 
 Although when this does occur I will send you a message with the comparison, so you won't be left with nothing
