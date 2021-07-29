@@ -73,7 +73,7 @@ Date | Can have a comparison only count games played on a certain day of month, 
 Dates | Can include games that only occurred in an arbitrary list of date |dates:(01/01/2000-12/12/2001-02/02/2003)
 Holiday | Can bring back games on a certain holiday. Should work with a good amount of US holidays | holiday:(Thanksgiving), holiday:(Fathers Day)
 Birthday | Can have any comparison only include games on a players birthday |Birthday, 2018 Birthday
-Negation | Options can be negated, pulling back only results which don't match the option. Wont work with Season or Date options, however you can alternatively accomplish negation through combination | Not O:BAL, Not playing-with:(peyton manning)
+Negation | Options can be negated, pulling back only results which don't match the option.| Not O:BAL, Not playing-with:(peyton manning), not 2015
 Combination | Can combine options together. Useful if you want to exclude certain dates/seasons, combine rounds, or combine other stuff | 2010-2014 + 2016-TODAY, 2019-11-03 TO 2019-12-01 + 2019-12-05 TO 2019-12-15, stanley cup + conference finals
 Difference | Can also find the difference between options. For example finding out how much better a player does at home vs away | home diff away
 Best/Worst Seasons | Special mode where you'll see the best/worst season stretch the player for each stat | show-best-season, show-worst-season:3
