@@ -75,7 +75,7 @@ Dates | Can include games that only occurred in an arbitrary list of date |dates
 Holiday | Can bring back games on a certain holiday. Should work with a good amount of US holidays | holiday:(Thanksgiving), holiday:(Fathers Day)
 Birthday | Can have any comparison only include games on a players birthday |Birthday, 2018 Birthday
 Negation | Options can be negated, pulling back only results which don't match the option.| Not O:BAL, Not playing-with:(peyton manning), not 2015
-Combination | Can combine options together. Useful if you want to exclude certain dates/seasons, combine rounds, or combine other stuff | 2010-2014 + 2016-TODAY, 2019-11-03 TO 2019-12-01 + 2019-12-05 TO 2019-12-15, stanley cup + conference finals
+Combination | Can combine options together | stanley cup + conference finals, summer + fall, tuesday + thursday + saturday
 Difference | Can also find the difference between options. For example finding out how much better a player does at home vs away | home diff away
 Best/Worst Seasons | Special mode where you'll see the best/worst season stretch the player for each stat | show-best-season, show-worst-season:3
 Seasons Leading | Special mode where you'll see how often a player led the league, or finished in the top X, of each stat | show-seasons-leading, show-seasons-leading:5
