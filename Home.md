@@ -38,7 +38,7 @@ Age| Only include games before (the default) or after a players age. Can also do
 Season Age| Same as age, but based on entire season age instead of specific date rage. Season age is calculated using the same method as Sports-Reference | season-age 30, after season-age 35, season-age 20-25
 Current Age | Includes games based on the age of the youngest player in the comparison | current-age
 Current Season Age | Includes seasons based on the age of the youngest player in the comparison | current-season-age
-Games | First or last games. By default career games, but can specify a specific season. Can also specify a range instead of first/last | First 200 games, Last 20 games, first 6 games 2012, games 50-100, games 50-100 reversed
+Games | First or last games. By default career games, but can specify a specific season. Can also specify a range instead of first/last. These cannot be negated | First 200 games, Last 20 games, first 6 games 2012, games 50-100, games 50-100 reversed
 Starts | Can have any comparison only include starts, or only include non starts| starts, last 10 starts, first 20 games no starts
 First/Last Games | Automatically compare all the players first/last X games (or starts), based on the player with the least amount of games| first-games, last-games, first starts
 Playoffs | The default is to only show regular season stats, but you can get any comparison to only include playoff stats or include both playoffs and regular season stats combined asked. For NHL this now refers to the ending year of the season, so 2010 refers to playoffs of the 2009-2010 season | playoffs, 2019 playoffs, Last 20 games including playoffs
