@@ -30,10 +30,10 @@ Type| Explanation | Examples
 ---|---|----
 Career | The default comparison when there's no option provided, over the players entire career | career, (when there's no option provided)
 Season | Comparison over entire seasons or season ranges. For NHL this refers to the starting year of the season, so 2010 refers to the 2010-2011 season | 2019, 2010-2015
-Season shortcuts | Shortcuts to grab first/last seasons | First 4 seasons, Last season, last year
+Season shortcuts | Shortcuts to grab first/last seasons. These cannot be negated | First 4 seasons, Last season, last year
 First/Last Seasons | Automatically compare all the players first/last X seasons, based on the player with the least amount of seasons | first-seasons, last-seasons
 Date | Comparison between a specific date range. Can use MIN or MAX/TODAY as shortcuts | 2019-11-03 TO 2019-12-01, MIN TO 2015-10-27, 2016-12-04 TO TODAY, 1976-12-09
-Date shortcuts | Shortcuts for various date ranges| Last month, Last 3 days, First week, Last 2 years-calendar
+Date shortcuts | Shortcuts for various date ranges. These cannot be negated | Last month, Last 3 days, First week, Last 2 years-calendar
 Age| Only include games before (the default) or after a players age. Can also do an age range | age 30, before age 25y172d, after age 35, age 20-25
 Season Age| Same as age, but based on entire season age instead of specific date rage. Season age is calculated using the same method as Sports-Reference | season-age 30, after season-age 35, season-age 20-25
 Current Age | Includes games based on the age of the youngest player in the comparison | current-age
