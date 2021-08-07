@@ -93,7 +93,7 @@ Command | Explanation | Resulting Image
 !nflcompare \<derrick henry, zeke elliot, dalvin cook>[stat:YDS=100 show-record] | Each RBs stats in games they rushed for 100+ yards, including team record | https://i.imgur.com/X52WBSM.png
 !nhlcompare \<lundqvist, price, fluery, luongo>[first 10 elimination games] | Each goalies stats in their first 10 elimination games | https://i.imgur.com/Tf92PfZ.png
 !nflcompare \<brady, manning, rodgers, brees>[show-seasons-leading:5 first 16 seasons] | How often each player finished top 5 in each stat over their first 16 seasons | https://i.imgur.com/uyiSDW8.jpg
-!mlbcompare \<acuna, tatis jr, soto>[last 162 games hide-names hide-dates] | Blind comparison of each player's last 162 games | https://i.imgur.com/OerjSMF.png 
+!mlbcompare \<acuna, tatis jr, soto>[last 162 games hide-names hide-dates] | Blind comparison of each player's last 162 games | https://i.imgur.com/JE8aaBs.png 
 
 # Search Results
 I use my own sorting method when multiple players come back in a search. The two biggest factors are if a player is currently active or made the HOF, however it also takes into account making all star games/pro bowls, career length, etc. If the comparison isn't bringing back the right players, usually you can get the right one by specifying a full name (William Michael Smith vs William Dills Smith). In even rarer cases where full names are exactly the same, you can use Sports Reference IDs (ahose01 vs ahose02).
