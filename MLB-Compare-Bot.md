@@ -40,6 +40,7 @@ Facing Starter | Splits when facing a starter or reliever | facing-starter, 2021
 Pitch Count/Innings Pitched | Splits after throwing a certain number of pitches or innings | pitch-count:90, innings-pitched:7
 At Bat Pitch Count | Splits on at bats that go a specific number of pitches | at-bat-pitch-count:3, at-bat-pitch-count:7-MAX
 Batting In Front Of/Behind | Batting splits while appearing in the order in front of or behind a specific player | batting-in-front:(trout), batting-behind:(trout)
+Hit Location | Only include balls hit to a specific position | hit-location:LF, hit-location:SS
 On Field With/Against | Stats when a player is on field with another player or against another player | on-field-with:(SS=lindor), on-field-against:(trout)
 Playing condition | Condition/weather related splits, based on the weather at game start | grass, artificial, rain, clear, temperature:90, wind:10-20 
 Detailed Location | More location related splits | country:(Japan), state:CA, city:(new york), time-zone:EDT
