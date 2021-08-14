@@ -34,7 +34,7 @@ Men On Base | Splits by men on base | bases-empty, men-on-base, bases-loaded, ri
 Count | Splits related to the count. MLB.com will occasionally have different pitch data that BRef | count:1-2, after-count:1-2, swinging-on-count:3-0, strikes:2, balls:1, batter-ahead, pitcher-ahead, even-count, first-pitch, swung-at-first-pitch
 Situation | Splits based on the game situation. For example walk-off tells you how many walk-off Hs/HRs/etc a player had, walk-off-opp tells you their stats in walk off opportunities | walk-off, walk-off-opp, go-ahead, go-ahead-opp, game-tying, game-tying-opp, tying-on-base, go-ahead-at-bat, winning-on-deck, last-batter
 Score | Splits based on the score/score margin/score difference at the time of the event from the POV of the players team | score:5-3, score-margin:-5-5, score-difference:5-MAX
-Ending Score | All the same options as score, but based on the score at the end of the event | ending-score:5-3, ending-score-margin:-5-5, ending-score-difference:5-MAX
+Ending Score | All the same options as score, but based on the score at the end of the event instead of the start | ending-score:5-3, ending-score-margin:-5-5, ending-score-difference:5-MAX
 Time Through Lineup/Facing Opponent | Splits based on the number of times through a lineup, or number of times facing a specific opponent | time-through-lineup:2, time-facing-opponent:3-MAX
 Facing Starter | Splits when facing a starter or reliever | facing-starter, 2021 not facing-starter
 Pitch Count/Innings Pitched | Splits after throwing a certain number of pitches or innings | pitch-count:90, innings-pitched:7
