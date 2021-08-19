@@ -23,6 +23,7 @@ Opponent Division | Can have any comparison only include playing against a certa
 Interdivision/Intradivision | Can have any comparison only include interdivision or intradivision games	| Interdivision, Intradivision
 Batting Against | Batter stats against a specific pitcher | batting-against:(kershaw), 2021 batting-against:(cole)
 Pitching Against | Pitching stats against a specific batter | pitching-against:(trout), 2021 pitching-against:(betts)
+Facing Stat Rank | Stats facing batters/pitchers ranked by a certain stat. Like stats against batters in the top 5 in OPS or against pitchers in the top 10 in ERA (up to top 100). Can be reversed to bring back the worst in the ranking | facing-stat-rank:OPS:5, facing-stat-rank:ERA:10, facing-stat-rank-reversed:OPS:5
 First/Last Plate Appearances/Innings Pitched | See a players stats over their first/last plate appearances, at bats, innings pitched, batters faced, or pitches thrown | first 1000 plate-appearances, last 2000 at-bats, first 100 innings, last 500 batters-faced, first 500 pitches
 First/Last Plate Appearances/Innings Pitched Shortcuts | Perform the comparison based on whichever player has the least amount of plate appearances, innings pitched, etc. | first-plate-appearances, last-innings, first-pitches
 Platoon | Platoon splits. Note that this can get messed up in the rare case a batter/pitcher is pulled mid at bat | facing-righty, facing-lefty, batting-righty, pitching-lefty
