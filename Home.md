@@ -57,7 +57,7 @@ First/Second half | Can have any comparison only include the first or second hal
 Pre/post all-star | Similar to First/Second half, but will completely skip seasons without an all star game. Will not work for NFL | Pre-All-Star, Post-All-Star
 Season Number | Only include entire seasons where a player wore a certain number(s) for a team | number:4, number:5-9, season-number:4
 Game Number | Only include games when a player was wearing certain number(s). This is only useful if a player wore different numbers for a team during the same season, and is much slower than season number. Will not work for NFL. For MLB the data is pretty spotty until 2011 | game-number:4, game-number:5-9
-Stat | Can have any comparison only include games where a player had a certain stat value, or multiple. Will work with any stat you see in the comparison | Stat:HR, Stat:PIM=2, Stat:TD=2-4
+Stat | Can have any comparison only include games where a player had a certain stat value, or multiple. Will work with any stat you see in the comparison. | Stat:HR, Stat:PIM=2, Stat:TD=2-4, Stat:G=2-MAX
 Max Stat | Can find the game, week, month, or season where the player had the max value for a stat. For example find the best 5 season stretch in terms of batting average a player had, best 10 game stretch in terms of goals, etc. Can also do "Min-Stat" for the worst stretch. | Max-Stat:AVG:Seasons~5, Max-Stat:G:Games~10
 Max Streak | Can find the longest game or season streak where a player had a certain value for a stat | Max-Streak:HR, Max-Streak:G=2
 Playing with | Can have any comparison only include playing with a specific player. You can also use "starting-with" to only include games both players started | playing-with:(mike trout), starting-with:(peyton manning)
