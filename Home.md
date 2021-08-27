@@ -78,7 +78,7 @@ Facing Former Team/Franchise | Game facing a player's former team/franchise | fa
 Negation | Options can be negated, pulling back only results which don't match the option.| Not O:BAL, Not playing-with:(peyton manning), not 2015
 Combination | Can combine options together | stanley cup + conference finals, summer + fall, tuesday + thursday + saturday
 Difference | Can also find the difference between options. For example finding out how much better a player does at home vs away | home diff away
-Best/Worst Seasons | Special mode where you'll see the best/worst season stretch the player for each stat | show-best-season, show-worst-season:3
+Best/Worst Seasons | Special mode where you'll see the best/worst season stretch the player for each stat. The stretches can be different for each stat | show-best-season, show-worst-season:3
 Seasons Leading | Special mode where you'll see how often a player led the league, or finished in the top X, of each stat. Only works up to top 10 | show-seasons-leading, show-seasons-leading:5
 Blind Comparisons | Special mode where you can hide the name of the players, the date range the players played, the query ran, or a combination of the three | hide-names hide-dates hide-query
 Show Dates | By default the comparison will only show you the date range the query matches (i.e. 2020-04-03 to 2021-05-12). You can instead show each individual date. Will look ugly with a lot of dates, only a max of 20 can be shown | show-dates
