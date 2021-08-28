@@ -21,8 +21,8 @@ Interleague/Intraleague	| Can have any comparison only include interleague or in
 Team Division | Can have any comparison only include playing a certain division	| team-division:NL-East, 2010-2014 team-divsion:AL-West
 Opponent Division | Can have any comparison only include playing against a certain division | opponent-division:NL-East, 2010-2014 opponent-divsion:AL-West
 Interdivision/Intradivision | Can have any comparison only include interdivision or intradivision games	| Interdivision, Intradivision
-Batting Against | Batter stats against a specific pitcher | batting-against:(kershaw), 2021 batting-against:(cole)
-Pitching Against | Pitching stats against a specific batter | pitching-against:(trout), 2021 pitching-against:(betts)
+Batting Against | Batter stats against a specific pitcher. Like all queries default will be regular season only | batting-against:(kershaw), 2021 batting-against:(cole) including playoffs
+Pitching Against | Pitching stats against a specific batter. Like all queries default will be regular season only | pitching-against:(trout), 2021 pitching-against:(betts) including playoffs
 Facing Stat | Splits facing batters/pitchers with a certain stat. Like stats against batters with an OPS over .800 or against pitcher with an ERA under 3 for that season. Defaults to only qualified players | facing-stat:OPS=0.800, facing-stat:ERA=min-3
 Facing Stat Rank | Splits facing batters/pitchers ranked by a certain stat. Like stats against batters in the top 5 in OPS or against pitchers in the top 10 in ERA for that season. Can be reversed to bring back the worst in the ranking. Defaults to only qualified players | facing-stat-rank:OPS=5, facing-stat-rank:ERA=10, facing-stat-rank-reversed:OPS=5
 First/Last Plate Appearances/Innings Pitched | See a players stats over their first/last plate appearances, at bats, innings pitched, batters faced, or pitches thrown | first 1000 plate-appearances, last 2000 at-bats, first 100 innings, last 500 batters-faced, first 500 pitches
