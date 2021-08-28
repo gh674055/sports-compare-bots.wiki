@@ -32,7 +32,7 @@ On Ice With/Against | Stats when a player is on ice with certain teammates or ag
 Assisted By/On | How often a player is assisted by another player, or how often they assist on another player | assisted-by:(mcdavid), assisted-on:(mcdavid)
 Points With | How often a player is involved on points with another player, either assists or goals | points-with:(mcdavid)
 Faceoff Against | Faceoff stats against a specific opponent | faceoff-against:(crosby)
-Shot On | Skater stats shooting against a specific goalie | shot-on:(price), 2020 shot-on:(helle)
+Shot On | Skater stats shooting against a specific goalie. Like all queries default will be regular season only | shot-on:(price), 2020 shot-on:(helle) including playoffs
 Winning/Losing/Playoff Opponents | Can only include games against teams that ended up having a winning record, losing record, or made the playoffs at the end of the season | winning-opponents, losing-opponents, 2010-2014 playoff-opponents
 Opponent Standings/Goals/Goals Allowed Ranking | Can only include games against teams that had a top standings, goals, or goals allowed ranking at the end of the season. Can also be reversed to bring back the worst teams | opponent-standings-rank:10, opponent-goals-rank:5-10, opponent-goals-allowed-rank:5-15, opponent-standings-rank:10:reverse
 Special Stats | Along with the special stats mentioned on the main page, there are some specific to the MLB | show-advanced, show-star
