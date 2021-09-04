@@ -62,8 +62,9 @@ Max Stat | Can find the game, week, month, or season where the player had the ma
 Max Streak | Can find the longest game or season streak where a player had a certain value for a stat | Max-Streak:HR, Max-Streak:G=2
 Playing with | Can have any comparison only include playing with a specific player. You can also use "starting-with" to only include games both players started | playing-with:(mike trout), starting-with:(peyton manning)
 Playing against | Can have any comparison only include playing against a specific player.  You can also use "starting-against" to only include games both players started | playing-against:(mike trout), starting-against:(lundqvist)
-Season Game | Can have any comparison only include a specific season game or game range. | Season-Game:1-8, 2015 Season-Game:7, 2018 Season-Gm:6-10
-Career Game | Can have any comparison only include a specific career game or career game range. | Career-Game:7, Cg:50-100
+Season Game | Can have any comparison only include a specific season game or game range. | Season-Game:1-8, 2015 Season-Game:7, 2018 Season-Game:6-10
+Team Game | Can have any comparison only include a specific season team game or game range. | Team-Game:1-8, 2015 Team-Game:7, 2018 Team-Game:6-10
+Career Game | Can have any comparison only include a specific career game or career game range. | Career-Game:7, Career-Game:50-100
 Days/Games/Starts Rest | Can have any comparison only include a games where a player had a specific amount of days/games/starts rest. | 2015 Days-Rest:7, 2018 games-rest:6-10, starts-rest:1-8
 Days/Games/Starts In A Row | Can have any comparison only include games where a player played a specific amount of days/games/starts in a row, including the given game | 2015 Days-In-A-Row:3, 2018 Games-In-A-Row:2-4, Starts-In-A-Row:1-3
 Result | Can have any comparison only include games the player won/lost/tied | Win, 2018 Loss, Tie
