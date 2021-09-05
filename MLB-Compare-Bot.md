@@ -29,7 +29,7 @@ Facing Stat Percent | Splits facing batters/pitchers ranked by a certain stat pe
 First/Last Plate Appearances/Innings Pitched | See a players stats over their first/last plate appearances, at bats, innings pitched, batters faced, or pitches thrown | first 1000 plate-appearances, last 2000 at-bats, first 100 innings, last 500 batters-faced, first 500 pitches
 First/Last Plate Appearances/Innings Pitched Shortcuts | Perform the comparison based on whichever player has the least amount of plate appearances, innings pitched, etc. | first-plate-appearances, last-innings, first-pitches
 Platoon | Platoon splits. Note that this can get messed up in the rare case a batter/pitcher is pulled mid at bat | facing-righty, facing-lefty, batting-righty, pitching-lefty
-Position | Splits by position. Similar to BRef in that we count PH/PR as separate positions, but we don't have the idea of a "as PH for DH" position. Pinch-hitting for the DH just counts as PH | position:2B, position:2-3, position:OF, position:IF, pinch-hitting
+Position | Splits by position at the time of the at bat. Similar to BRef in that we count PH/PR as separate positions, but we don't have the idea of a "as PH for DH" position. Pinch-hitting for the DH just counts as PH | position:2B, position:2-3, position:OF, position:IF, pinch-hitting
 Inning | Splits by inning | inning:1st, inning:7-9, extra-innings, last-inning
 Leading Off | Stats when leading off any inning, leading off the game (either top or bottom of the first), or leading off the whole game (top of first only) | leading-off-inning, leading-off-game, leading-off-whole-game
 Out | Splits by number of outs | outs:0, outs:1-2, last-out
@@ -54,8 +54,9 @@ Statcast | Query options related to statcast data | pitch-speed:100, pitch-spin:
 Opponent Standings/Runs/Runs Allowed Ranking | Can only include games against teams that had a top standings, runs, or runs allowed ranking at the end of the season. Can also reverse the ranking to bring back the worst teams | opponent-standings-rank:10, opponent-runs-rank:5-15, opponent-runs-allowed-rank:3-5, opponent-standings-rank:10:reverse
 Opponent AVG/OBP/SLG/OPS/wRC+/ERA- Ranking | The same ranking can be done for AVG, OBP, SLG, OPS, wRC+ or ERA-. The "+" in wRC+ must be escaped | opponent-avg-rank:10, opponent-wrc\\+-rank:3-5, opponent-era--rank:5:reverse
 Save Situation | Only include games the player entered in a save situation or non save situation | save-situation, 2018 non-save-situation
-Position | By default stats are brought up based on the position of the first dude, but you override this by putting "batting" or "pitching" anywhere in the query | batting, 2010 to 2019 pitching
+Hitting/Pitching | By default stats are brought up based on the position of the first dude, but you override this by putting "batting" or "pitching" anywhere in the query | batting, 2010 to 2019 pitching
 Day After Pitching/Hitting | Get batting stats the day after pitching, or pitching stats the day after hitting | day-after-pitching, 2021 day-after-hitting
+Game/Season Position | Get full games/seasons a player played a certain position. Can specifically get the "primary" position, which for games is the first position they played and for seasons is the position they played the post. | game-position:2B, season-position:2-3, primary-game-position:OF, primary-season-position:IF
 Activated From IL | Stats on days the player is activated from the IL | activated-from-IL
 Special Stats | Along with the special stats mentioned on the main page, there are some specific to the MLB | show-statcast, show-run-support
 
