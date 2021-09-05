@@ -55,6 +55,7 @@ Opponent Standings/Runs/Runs Allowed Ranking | Can only include games against te
 Opponent AVG/OBP/SLG/OPS/wRC+/ERA- Ranking | The same ranking can be done for AVG, OBP, SLG, OPS, wRC+ or ERA-. The "+" in wRC+ must be escaped | opponent-avg-rank:10, opponent-wrc\\+-rank:3-5, opponent-era--rank:5:reverse
 Save Situation | Only include games the player entered in a save situation or non save situation | save-situation, 2018 non-save-situation
 Position | By default stats are brought up based on the position of the first dude, but you override this by putting "batting" or "pitching" anywhere in the query | batting, 2010 to 2019 pitching
+Day After Pitching/Hitting | Get batting stats the day after pitching, or pitching stats the day after hitting | day-after-pitching, 2021 day-after-hitting
 Activated From IL | Stats on days the player is activated from the IL | activated-from-IL
 Special Stats | Along with the special stats mentioned on the main page, there are some specific to the MLB | show-statcast, show-run-support
 
