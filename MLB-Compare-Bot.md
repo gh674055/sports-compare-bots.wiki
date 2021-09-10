@@ -30,9 +30,9 @@ First/Last Plate Appearances/Innings Pitched | See a players stats over their fi
 First/Last Plate Appearances/Innings Pitched Shortcuts | Perform the comparison based on whichever player has the least amount of plate appearances, innings pitched, etc. | first-plate-appearances, last-innings, first-pitches
 Platoon | Platoon splits. Note that this can get messed up in the rare case a batter/pitcher is pulled mid at bat | facing-righty, facing-lefty, batting-righty, pitching-lefty
 Position | Splits by position at the time of the at bat. Similar to BRef in that we count PH/PR as separate positions, but we don't have the idea of a "as PH for DH" position. Pinch-hitting for the DH just counts as PH | position:2B, position:2-3, position:OF, position:IF, pinch-hitting
-Inning | Splits by inning | inning:1st, inning:7-9, extra-innings, last-inning
+Inning | Splits by inning | first-inning, ninth-inning, inning:7-9, extra-innings, last-inning
 Leading Off | Stats when leading off any inning, leading off the game (either top or bottom of the first), or leading off the whole game (top of first only) | leading-off-inning, leading-off-game, leading-off-whole-game
-Out | Splits by number of outs | outs:0, outs:1-2, last-out
+Out | Splits by number of outs | no-outs, two-outs, outs:1-2, last-out
 Men On Base | Splits by men on base | bases-empty, men-on-base, bases-loaded, risp, man-on-third, men-on-base-number:2
 Count | Splits related to the count. MLB.com will occasionally have different pitch data that BRef | count:1-2, after-count:1-2, swinging-on-count:3-0, strikes:2, balls:1, batter-ahead, pitcher-ahead, even-count, first-pitch, swung-at-first-pitch
 Situation | Splits based on the game situation. For example walk-off tells you how many walk-off Hs/HRs/etc a player had, walk-off-opp tells you their stats in walk off opportunities | walk-off, walk-off-opp, go-ahead, go-ahead-opp, game-tying, game-tying-opp, tying-on-base, go-ahead-at-bat, winning-on-deck, last-batter
