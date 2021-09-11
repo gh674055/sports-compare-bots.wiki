@@ -74,7 +74,7 @@ Command | Explanation | Resulting Image
 Stats brought back by the bot will update live before stats are posted to Baseball Reference. However this does not work with BRef specific stats (WAR, DRS, WPA, etc) that I can't calculate myself. If you see an asterisk next to these stats it means there was a game in the comparison that BRef doesn't have yet, so these stats are not updated live.
 
 # Stat coverage
-90% of the time stats are coming from Baseball Reference, in which case the stat coverage will match [theirs](https://www.baseball-reference.com/about/coverage.shtml). However this will change if you perform any fancy query that requires play by play data (batter vs pitcher, stats by inning, out, men on base, etc.). I pull play by play data from the mlb.com, which only as of now starts having data in 1974.
+90% of the time stats are coming from Baseball Reference, in which case the stat coverage will match [theirs](https://www.baseball-reference.com/about/coverage.shtml). Coverage for play by play data is much different than normal data and is described below.
 
 FanGraphs specific stats (wRC+, ERA-/FIP-, etc.) are calculated manually using the constants/park factors FanGraphs makes publicly available [here](https://www.fangraphs.com/guts.aspx). Since these values are rounded, it is possible for the calculations to be different than what FanGraphs calculates with the accurate values. This should only lead to +/-1 differences outside of comparisons over very small ranges
 
