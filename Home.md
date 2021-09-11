@@ -28,7 +28,7 @@ These query options will work with any of the bots. Each bots own page will have
 
 Type| Explanation | Examples
 ---|---|----
-Career | The default comparison when there's no option provided, over the players entire career | career, (when there's no option provided)
+Career | The default comparison when there's no option provided, over the players entire regular season career | career, (when there's no option provided)
 Season | Comparison over entire seasons or season ranges. Can use MIN or MAX/TODAY as shortcuts. For NHL this refers to the starting year of the season, so 2010 refers to the 2010-2011 season | 2019, 2010-2015, min-2002, 2009-max
 Season shortcuts | Shortcuts to grab first/last seasons. These cannot be negated | First 4 seasons, Last season, last year
 First/Last Seasons | Automatically compare all the players first/last X seasons, based on the player with the least amount of seasons | first-seasons, last-seasons
