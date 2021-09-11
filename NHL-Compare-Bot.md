@@ -53,9 +53,11 @@ Stats brought back by the bot will update live before stats are posted to Hockey
 # Stat Coverage
 90% of the data I pull back actually comes from nhl.com, not Hockey Reference. The only stats I use hockey reference for is xG/scoring chance data. The fancy query options that require shift report data (On Ice With/Against, Strength, etc.) will only start working in 2010.
 
-I calculated era adjusted stats using the [methodology](https://www.hockey-reference.com/about/adjusted_stats.html) Hockey Reference uses. They don't calculate adjusted stats on a game by game basis or in the playoffs, so I do take some liberties when calculating them myself. I do include the scoring era adjustment and the roster size adjustment, but I don't include the season length adjustment. I feel it doesn't make sense to include that unless you are covering full seasons.
+I calculate era adjusted stats using the [methodology](https://www.hockey-reference.com/about/adjusted_stats.html) Hockey Reference uses. Rarely I do end up off by one compared to their numbers, guessing it's a rounding issue.
 
-For some of the Hockey Reference goalie stats (GSAA, GA-, adjGAA) sometimes I will get different numbers than Hockey Reference. Half the time I have no idea what they are doing for stats like GSAA, often times the career number is nowhere near just adding up the individual season numbers. Typically these numbers end up matching up with sites like Natural Stat Trick, they always calculate GSAA by adding up the individual seasons
+They don't calculate adjusted stats on a game by game basis or in the playoffs, so I do take some liberties when calculating them myself. I do include the scoring era adjustment and the roster size adjustment, but I don't include the season length adjustment. I feel it doesn't make sense to include that unless you are covering full seasons.
+
+For some of the Hockey Reference goalie stats (GSAA, GA-, adjGAA) often I will get different numbers than Hockey Reference. Half the time I have no idea what they are doing for stats like GSAA, often times the career number is nowhere near just adding up the individual season numbers. Typically these numbers end up matching up with sites like Natural Stat Trick, they always calculate GSAA by adding up the individual seasons
 
 # Play by play data
 Features that require play by play data (on-ice stats, stats by period/score/time remaining, etc.) are handled much differently than standard features. Data is manually compiled from the NHL API HTML reports instead of directly from the NHL. Because of this there are a few things to keep an eye on
