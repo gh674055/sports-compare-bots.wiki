@@ -51,7 +51,7 @@ Command | Explanation | Resulting Image
 Stats brought back by the bot will update live before stats are posted to Hockey Reference/NHL.com. However this does not work with HRef specific stats (xGF, HD SV%, etc) that I can't calculate myself. If you see an asterisk next to these stats it means there was a game in the comparison that HRef doesn't have yet, so these stats are not updated live.
 
 # Stat Coverage
-90% of the data I pull back actually comes from nhl.com, not Hockey Reference. The only stats I use hockey reference for is xG/scoring chance data. The fancy query options that require shift report data (On Ice With/Against, Strength, etc.) will only start working in 2010.
+90% of the data I pull back actually comes from nhl.com, not Hockey Reference. The only stats I use hockey reference for is xG/scoring chance data.
 
 I calculate era adjusted stats using the [methodology](https://www.hockey-reference.com/about/adjusted_stats.html) Hockey Reference uses. Rarely I do end up off by one compared to their numbers, guessing it's a rounding issue.
 
