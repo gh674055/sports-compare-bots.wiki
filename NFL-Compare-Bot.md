@@ -50,7 +50,7 @@ Command | Explanation | Resulting Image
 # Stat Coverage
 All of the data for the bot comes from Pro Football Reference. Because of this stats will not update until they are posted to PRef, which is usually the morning after games.
 
-Era adjusted passing stats are calculated using the [methodology](https://www.pro-football-reference.com/about/glossary.htm#yscm) Pro Football Reference uses. Sometimes my numbers do end up off by one from theirs, guessing it's a difference with rounding
+Era adjusted passing stats are calculated using the [methodology](https://www.pro-football-reference.com/about/glossary.htm#yscm) Pro Football Reference uses. Sometimes my numbers do end up off by one from theirs, guessing it's a difference with rounding somewhere
 
 # Fantasy Scoring
 Event | Points
