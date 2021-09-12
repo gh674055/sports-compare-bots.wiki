@@ -21,6 +21,8 @@ Interleague/Intraleague	| Can have any comparison only include interleague or in
 Team Division | Can have any comparison only include playing a certain division	| team-division:NL-East, 2010-2014 team-divsion:AL-West
 Opponent Division | Can have any comparison only include playing against a certain division | opponent-division:NL-East, 2010-2014 opponent-divsion:AL-West
 Interdivision/Intradivision | Can have any comparison only include interdivision or intradivision games	| Interdivision, Intradivision
+National Game | Stats in games broadcasted nationally. By default I skip games nationally televised on MLB Network, Twitter, YouTube, and Facebook since I don't think most people consider those "national broadcasts" | national-game
+TV/Radio Network | Stats in games broadcasted on a certain TV/Radio network | tv-network:ESPN, tv-network:ESPN-ESPN2, radio-network:WFAN
 Batting Against | Batter stats against a specific pitcher. Like all queries default will be regular season only | batting-against:(kershaw), 2021 batting-against:(cole) including playoffs
 Pitching Against | Pitching stats against a specific batter. Like all queries default will be regular season only | pitching-against:(trout), 2021 pitching-against:(betts) including playoffs
 Facing Stat | Splits facing batters/pitchers with a certain stat. Like stats against batters with an OPS over .800 or against pitcher with an ERA under 3 for that season. Defaults to only qualified players | facing-stat:OPS=0.800, facing-stat:ERA=min-3
