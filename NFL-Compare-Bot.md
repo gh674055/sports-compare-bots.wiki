@@ -15,6 +15,7 @@ Type| Explanation | Examples
 ---|---|----
 Time | Can have any comparison only include games based on time. This uses the same start time definitions PFR uses (before 12PM ET for morning, 12-1:30PM ET for early, 4-6PM ET for afternoon, after 7PM ET for late) | morning, early, afternoon, late
 National Game | Can only include "nationally televised" games. Similar to PFF this is more of an approximation since we don't check if a game was actually nationally televised. This will consider any games not on Sunday, any Sunday games not in early/afternoon, and any playoff games nationally televised | primetime, last 6 primetime games
+Week | Games during a certain week or week range | week:1, 2012 week:2-9, last 9 weeks, first 20 weeks
 Team Conference | Can have any comparison only include playing for a certain league| team-conference:Eastern, 2010-2014 team-conference:Western
 Opponent Conference  | Can have any comparison only include playing against a certain conference | opponent-conference:Eastern, 2010-2014 opponent-conference:Western
 Interconference/Intraconference	| Can have any comparison only include interconference or intraconference games	| Interconference, Intraconference
