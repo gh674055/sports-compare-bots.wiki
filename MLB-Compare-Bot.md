@@ -33,6 +33,7 @@ First/Last Plate Appearances/Innings Pitched Shortcuts | Perform the comparison 
 Platoon | Platoon splits. Note that this can get messed up in the rare case a batter/pitcher is pulled mid at bat | facing-righty, facing-lefty, batting-righty, pitching-lefty
 Position | Splits by position at the time of the at bat. Similar to BRef in that we count PH/PR as separate positions, but we don't have the idea of a "as PH for DH" position. Pinch-hitting for the DH just counts as PH | position:2B, position:2-3, position:OF, position:IF, pinch-hitting
 Inning | Splits by inning | first-inning, ninth-inning, inning:7-9, extra-innings, last-inning
+Bottom/Top Inning | Splits by bottom/top inning | top-inning, bottom-inning
 Leading Off | Stats when leading off any inning, leading off the game (either top or bottom of the first), or leading off the whole game (top of first only) | leading-off-inning, leading-off-game, leading-off-whole-game
 Out | Splits by number of outs | no-outs, two-outs, outs:1-2, last-out
 Men On Base | Splits by men on base | bases-empty, men-on-base, bases-loaded, risp, man-on-third, men-on-base-number:2
