@@ -84,7 +84,7 @@ FanGraphs specific stats (wRC+, ERA-/FIP-, etc.) are calculated manually using t
 
 With the Statcast stats for some reason the numbers that come back from the MLB API can be slightly different than what they appear on Baseball Savant (although early in the statcast era they can be really different). The bot will sometimes show different numbers than Baseball Savant because of this. My hunch is the MLB API shows the "original" data while Baseball Savant gets the updated data when there's a correction. Average hit distance is often very different than the number on Baseball Savant. As far as I can tell they sometimes include foul balls, which really brings down their number
 
-# Play by play data/MLB.com data
+# MLB.com data
 
 Features that require MLB.com data (play by play features, splits by stadium, weather, etc.) are handled much differently than standard features. These are pulled from the MLB API instead of Baseball Reference. Because of this there are a few things to keep an eye on
 * Play by play data only appears on MLB.com starting in 1974
