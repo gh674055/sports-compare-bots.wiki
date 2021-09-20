@@ -78,17 +78,18 @@ Command | Explanation | Resulting Image
 Stats brought back by the bot will update live before stats are posted to Baseball Reference. However this does not work with BRef specific stats (WAR, DRS, WPA, etc) that I can't calculate myself. If you see an asterisk next to these stats it means there was a game in the comparison that BRef doesn't have yet, so these stats are not updated live.
 
 # Stat coverage
-90% of the time stats are coming from Baseball Reference, in which case the stat coverage will match [theirs](https://www.baseball-reference.com/about/coverage.shtml). Coverage for play by play data is much different than normal data and is described below.
+90% of the time stats are coming from Baseball Reference, in which case the stat coverage will match [theirs](https://www.baseball-reference.com/about/coverage.shtml). Some features require data from MLB.com, including any play by play data. Coverage for MLB.com features is much different and covered below
 
 FanGraphs specific stats (wRC+, ERA-/FIP-, etc.) are calculated manually using the constants/park factors FanGraphs makes publicly available [here](https://www.fangraphs.com/guts.aspx). Since these values are rounded, it is possible for the calculations to be different than what FanGraphs calculates with the accurate values. This should only lead to +/-1 differences outside of comparisons over very small ranges
 
 With the Statcast stats for some reason the numbers that come back from the MLB API can be slightly different than what they appear on Baseball Savant (although early in the statcast era they can be really different). The bot will sometimes show different numbers than Baseball Savant because of this. My hunch is the MLB API shows the "original" data while Baseball Savant gets the updated data when there's a correction. Average hit distance is often very different than the number on Baseball Savant. As far as I can tell they sometimes include foul balls, which really brings down their number
 
-# Play by play data
+# Play by play data/MLB.com data
 
-Features that require play by play data (batter vs pitcher stats, stats by count/inning/men on base, etc.) are handled much differently than standard features. These are pulled from the MLB API instead of Baseball Reference. Because of this there are a few things to keep an eye on
+Features that require MLB.com data (play by play features, splits by stadium, weather, etc.) are handled much differently than standard features. These are pulled from the MLB API instead of Baseball Reference. Because of this there are a few things to keep an eye on
 * Play by play data only appears on MLB.com starting in 1974
 * Pitch data starts appearing around 1988, however early on there are occasionally games that are missing the data. These games are often different than the ones missing on Baseball Reference, so in the 80s/90s you'll often get different numbers than them
 * For pitchers and runs scored, I count based on the state of the game at the time the run ends up scoring. Meaning if a batter gets on base on an 0-2 count, but ends up scoring on a 3-0 count, this will go against the pitchers 3-0 count stats. Baseball Reference appears to do this for some of their splits, but others they base it on the game state at the time the runner reached based. I will always based it on the state when the run scores, even for inherited runners
 * Data will sometimes be different than what is on Baseball Reference. This could be either because I'm handling certain splits differently than BRef, or because the MLB will sometimes have slightly different data than BRef. Handling the play by play data is much more complicated than just scraping off BRef's game logs, so there's also the chance I'm just doing something wrong. For example I know the bot can sometimes get messed up if a batter/pitcher is pulled mid at bat
+* MLB.com only has data for the AL and NL, not the default leagues like FL, NA, etc
 * Will be much slower than normal features
