@@ -24,7 +24,7 @@ A comma separated list of players to include in the comparison, up to 20 players
 | Combining Player Stats | Ruth + Gehrig, Aaron + Eddie Matthews |
 
 # Query Options
-These query options will work with any of the bots. Each bots own page will have the options specific to that bot
+These query options will work with any of the bots. Each bot's own page will have the options specific to that bot
 
 Type| Explanation | Examples
 ---|---|----
@@ -78,6 +78,7 @@ Dates | Can include games that only occurred in an arbitrary list of date |dates
 Holiday | Can bring back games on a certain holiday. Should work with a good amount of US holidays | holiday:(Thanksgiving), holiday:(Fathers Day)
 Birthday | Can have any comparison only include games on a players birthday |Birthday, 2018 Birthday
 Facing Former Team/Franchise | Game facing a player's former team/franchise | facing-former-team, facing-former-franchise
+Moon Phase | Stats on days with a given moon phase as of 7 PM ET. For Full/New/First Quarter/Third Quarter moons that occur in the morning, we will also include the previous day
 Negation | Options can be negated, pulling back only results which don't match the option.| Not O:BAL, Not playing-with:(peyton manning), not 2015
 Combination | Can combine options together | stanley cup + conference finals, summer + fall, tuesday + thursday + saturday
 Difference | Can also find the difference between options. For example finding out how much better a player does at home vs away | home diff away
