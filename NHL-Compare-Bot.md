@@ -72,6 +72,6 @@ Features that require play by play data (on-ice stats, stats by period/score/tim
 * Shot and faceoff related stats will only start working in 2003
 * Takeaways, giveaways, hits, and blocks will only start working in 2005
 * The rest of the on-ice data will start working in 2007 (CF/CA, PDO, etc)
-* TOI/Shift related data will only start working in 2010
+* TOI/Shift related data will only start working in 2007
 * TOI data will often be slightly different than what you see on other sites like Natural Stat Trick. Often times the HTML Shift reports will have "bad data", and each site seems to have their own way to try to fix the data up. I try my best here but NST definitely does it better. Usually this is only a couple second differences
 * Will be significantly slower than normal features
