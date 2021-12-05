@@ -30,7 +30,7 @@ Type| Explanation | Examples
 ---|---|----
 Career | The default comparison when there's no option provided, over the players entire regular season career | career, (when there's no option provided)
 Season | Comparison over entire seasons or season ranges. Can use MIN or MAX as shortcuts. For NHL this refers to the starting year of the season, so 2010 refers to the 2010-2011 season | 2019, 2010-2015, min-2002, 2009-max
-Season shortcuts | Shortcuts to grab first/last seasons. These cannot be negated | First 4 seasons, Last season, last year
+Season shortcuts | Shortcuts to grab first/last seasons | First 4 seasons, Last season, last year
 First/Last Seasons | Automatically compare all the players first/last X seasons, based on the player with the least amount of seasons | first-seasons, last-seasons
 Date | Comparison between a specific date range. Can use MIN or MAX as shortcuts | 2019-11-03 TO 2019-12-01, MIN TO 2015-10-27, 2016-12-04 TO MAX, 1976-12-09
 Date shortcuts | Shortcuts for various date ranges. Can also do calendar dates, like the last 2 calendar weeks will be the last 2 full Monday-Sunday weeks from todays date | Last month, Last 3 days, First week, Last 2 calendar-weeks, Last 2 calendar-years
