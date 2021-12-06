@@ -52,7 +52,7 @@ Batting In Front Of/Behind | Batting splits while appearing in the order in fron
 Hit Location | Only include balls hit to a specific position | hit-location:LF, hit-location:SS
 On Field With/Against | Stats when a player is on field with another player or against another player | on-field-with:(SS=lindor), on-field-against:(trout)
 Playing condition | Condition/weather related splits, based on the weather at game start | grass, artificial, rain, clear, temperature:90, wind:10-20 
-Detailed Location | More location related splits | country:(Japan), state:CA, city:(new york), time-zone:EDT
+Detailed Location | More location related splits | country:(Japan), state:CA, city:(New York), time-zone:America/Chicago
 Caught By | Pitcher splits based on the catcher | caught-by:(gary sanchez), caught-by:(higgy)
 Umpire | Splits based on the umpire or home plate umpire | umpire:(Joe West), home-plate-umpire:(Joe West)
 Pitch Type | Splits based on pitch type | fastball, breaking, offspeed, four-seam, curveball, knuckle-ball
