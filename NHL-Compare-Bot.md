@@ -65,7 +65,7 @@ They don't calculate adjusted stats on a game by game basis or in the playoffs, 
 For some of the Hockey Reference goalie stats (GSAA, GA-) often I will get different numbers than Hockey Reference. Half the time I have no idea what they are doing for stats like GSAA, often times the career number is nowhere near just adding up the individual season numbers. Typically these numbers end up matching up with sites like Natural Stat Trick, they always calculate GSAA by adding up the individual seasons
 
 # Play by play data
-Features that require play by play data (on-ice stats, stats by period/score/time remaining, etc.) are handled much differently than standard features. Data is manually compiled from the NHL API HTML reports instead of directly from the NHL. Because of this there are a few things to keep an eye on
+Any queries that require going deeper than the game level (stats by period/score/time remaining/strength, on-ice stats, etc.) require pulling in play by play data. These are handled much differently than standard queries. Data is manually compiled from the NHL API HTML reports instead of pulled directly from the NHL. Because of this there are a few things to keep an eye on
 
 * Stats that require on-ice goal data will only start working in 2000 (+/-, GF/GA, 5v5 stats, etc.)
 * Shot and faceoff related stats will only start working in 2003 (thus goalie stats are pretty much useless before then)
@@ -75,7 +75,7 @@ Features that require play by play data (on-ice stats, stats by period/score/tim
 * TOI data will often be slightly different than what you see on other sites like Natural Stat Trick. Often times the HTML Shift reports will have "bad data", and each site seems to have their own way to try to fix the data up. I try my best here but NST definitely does it better. Usually this is only a couple second differences
 * Will be significantly slower than normal features
 
-# Relative Stats
+# Relative stats
 Every site does relative stats differently so numbers will often not match up to other places. The way I do them are:
 
 * In general stats will be the player on ice vs off ice, including all of the qualifiers in the query. If you do a players 5v5 stats in the third period with less than a minute to go of a tied game, it'll be numbers with him on the ice in that scenario vs off the ice in the same scenario.
