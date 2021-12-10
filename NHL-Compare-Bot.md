@@ -47,7 +47,7 @@ Examples of stuff that only works with the MLB Compare Bot. Generic example can 
 Command | Explanation | Resulting Image
 ---|---|---
 !nhlcompare \<McDavid, Matthews, Mackinnon>[2021 third-period score-margin:-1-1] | Each players stats during the third period of 1 goal games | https://i.imgur.com/HIpbbuS.jpg
-!nhlcompare \<Bergeron + Marchand + Pastrnak, Landeskog + MacKinnon + Rantanen>[2017-2021 on-ice-with 5v5] | Each lines 5v5 stats on ice together | https://i.imgur.com/BLcVrBf.jpg
+!nhlcompare \<Bergeron + Marchand + Pastrnak, Landeskog + MacKinnon + Rantanen>[2017-2021 on-line-with 5v5] | Each lines 5v5 stats on ice together | https://i.imgur.com/BLcVrBf.jpg
 !nhlcompare \<Auston Matthews>[2021 playoffs O:MTL on-ice-against:(danault), 2021 playoffs O:MTL not on-ice-against:(danault)] | Matthews playoff stats against the Canadians, with Danault on the ice vs Danault off the ice | https://i.imgur.com/Bjj1dQx.png
 !nhlcompare \<Mcdavid, draisaitl>[assisted-on home] | How often Mcdavid and Drai have assisted on eachothers home goals | https://i.imgur.com/8UrUHrD.png
 !nhlcompare <Ovechkin>[shot-on:(Lundqvist) arena:(madison square garden)] | Ovi's stats shooting on Lundqvist at MSG | https://i.imgur.com/69mLz2v.png
@@ -67,8 +67,8 @@ For some of the Hockey Reference goalie stats (GSAA, GA-) often I will get diffe
 # Play by play data
 Features that require play by play data (on-ice stats, stats by period/score/time remaining, etc.) are handled much differently than standard features. Data is manually compiled from the NHL API HTML reports instead of directly from the NHL. Because of this there are a few things to keep an eye on
 
-* Stats that require on-ice goal data will only start working in 2000 (+/-, GF/GA, etc.)
-* Shot and faceoff related stats will only start working in 2003
+* Stats that require on-ice data will only start working in 2000 (+/-, GF/GA, 5v5 stats, etc.)
+* Shot and faceoff related stats will only start working in 2003 (thus goalie stats are pretty much useless before then)
 * Takeaways, giveaways, hits, and blocks will only start working in 2005
 * The rest of the on-ice data will start working in 2007 (CF/CA, PDO, etc)
 * TOI/Shift related data will only start working in 2007
