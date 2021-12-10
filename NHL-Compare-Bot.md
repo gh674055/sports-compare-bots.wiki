@@ -75,3 +75,9 @@ Features that require play by play data (on-ice stats, stats by period/score/tim
 * TOI/Shift related data will only start working in 2007
 * TOI data will often be slightly different than what you see on other sites like Natural Stat Trick. Often times the HTML Shift reports will have "bad data", and each site seems to have their own way to try to fix the data up. I try my best here but NST definitely does it better. Usually this is only a couple second differences
 * Will be significantly slower than normal features
+
+# Relative stats
+Every site does relative stats differently so numbers will often not match up to other places. The way I do them are
+
+* In general stats will be the player on ice vs off ice, including all of the qualifiers in the query. If you do a players 5v5 stats in the third period with less than a minute to go of a tied game, it'll be numbers with him on the ice in that scenario vs off the ice in the same scenario.
+* Stats will only be relative to games the player played in, games that a player didn't play in are skipped. Every site seems to do this one differently but its much easier for me that way 
