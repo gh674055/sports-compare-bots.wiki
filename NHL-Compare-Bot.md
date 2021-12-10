@@ -67,7 +67,6 @@ For some of the Hockey Reference goalie stats (GSAA, GA-) often I will get diffe
 # Play by play data
 Features that require play by play data (on-ice stats, stats by period/score/time remaining, etc.) are handled much differently than standard features. Data is manually compiled from the NHL API HTML reports instead of directly from the NHL. Because of this there are a few things to keep an eye on
 
-* Play by play features will only start working in 1979
 * Stats that require on-ice goal data will only start working in 2000 (+/-, GF/GA, etc.)
 * Shot and faceoff related stats will only start working in 2003
 * Takeaways, giveaways, hits, and blocks will only start working in 2005
