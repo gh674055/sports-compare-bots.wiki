@@ -23,7 +23,6 @@ Team Division | Can have any comparison only include playing a certain division	
 Opponent Division | Can have any comparison only include playing against a certain division | opponent-division:Metropolitan, 2010-2014 opponent-divsion:Atlantic
 Interdivision/Intradivision | Can have any comparison only include interdivision or intradivision games	| Interdivision, Intradivision
 Playing condition | Condition/weather related splits, based on the weather at game start | outdoors, dome, grass, artificial, temperature:min-32, humidity:50-70, wind:10-20, wind-chill:min-32
-Detailed Location | More location related splits | country:(England), state:CA, city:(Philadelphia), time-zone:America/Chicago
 Before/After Bye | Bring back stats for games that occurred before or after a players bye game | before-bye, after-bye
 Game Before/After Bye | Bring back stats for the specific game that occurred right before or after a players bye game | game-before-bye, game-after-bye
 Winning/Losing/Playoff Opponents | Can only include games against teams that ended up having a winning record, losing record, or made the playoffs at the end of the season | winning-opponents, losing-opponents, 2010-2014 playoff-opponents
