@@ -49,7 +49,8 @@ Elimination/Clinching/Winner Take All | Only grab elimination, clinching, or win
 Ahead/Behind/Even In Series | Only playoff games the player's team was ahead, behind, or even in the series (doesn't work for NFL) | ahead-in-series, behind-in-series, last 3 years even-in-series
 Location | Can have any comparison only be for home/away games| away, 2016 away, last 10 home starts
 Arena/Stadium | Only include games played in a specific arena | stadium:(fenway park), 2012 arena:(nassau coliseum), stadium:(gillette)
-Detailed Location | More location related splits | country:(Japan), state:CA, city:(New York), time-zone:America/Chicago
+Game Detailed Location | Splits based on the location the game was played in | country:(Japan), state:CA, city:(New York), time-zone:America/Chicago
+Team/Opponent Detailed Location | Splits based on the location of the player's team or opponent's home stadium | opponent-country:(Canada), opponent-state:NY, team-city:(Los Angeles), opponent-time-zone:America/LosAngeles
 Team | Games played for a specific team. Treats franchises that are renamed as separate teams, so the Los Angeles Angels (LAA) are a different abbreviation than the Anaheim Angels (ANA). Based on the team abbreviations used by Sports Reference | T:LAA, 2018 T:MNS-ARI
 Opponent | Games played against a specific team. Treats franchises that are renamed as separate teams, so the Los Angeles Angels (LAA) are a different abbreviation than the Anaheim Angels (ANA). Based on the team abbreviations used by Sports Reference | O:LAA, 2018 O:MNS-ARI
 Team Franchise | Similar to Team, but franchise renames are treated as the same franchise. So ANA will bring back both the Los Angeles and Anaheim Angels. Based on the franchise abbreviations used by Sports Reference. Be careful because the franchise abbreviations can be outdated (i.e. the Angels are "ANA" not "LAA") | TF:ANA, 2018 TF:DAL-PHX
