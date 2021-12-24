@@ -34,8 +34,8 @@ Season shortcuts | Shortcuts to grab first/last seasons | First 4 seasons, Last 
 First/Last Seasons | Automatically compare all the players first/last X seasons, based on the player with the least amount of seasons | first-seasons, last-seasons
 Date | Comparison between a specific date range. Can use MIN or MAX as shortcuts | 2019-11-03 TO 2019-12-01, MIN TO 2015-10-27, 2016-12-04 TO MAX, 1976-12-09
 Date shortcuts | Shortcuts for various date ranges. Can also do calendar dates, like the last 2 calendar weeks will be the last 2 full Monday-Sunday weeks from todays date | Last month, Last 3 days, First week, Last 2 calendar-weeks, Last 2 calendar-years
-Age| Only include games before (the default) or after a players age. Can also do an age range | age 30, before age 25y172d, after age 35, age 20-25
-Season Age| Same as age, but based on entire season age instead of specific date rage. Season age is calculated using the same method as Sports-Reference | season-age 30, after season-age 35, season-age 20-25
+Age| Only include games before, after, or through a players age. Can also do an age range | before age 30, after age 25y172d, through age 35, age 20-25
+Season Age| Same as age, but based on entire season age instead of specific date rage. Season age is calculated using the same method as Sports-Reference | before season-age 30, after season-age 35, through season-age 28, season-age 20-25
 Current Age | Includes games based on the age of the youngest player in the comparison | current-age
 Current Season Age | Includes seasons based on the age of the youngest player in the comparison | current-season-age
 Games | First or last games. By default career games, but can specify a specific season. Can also specify a range instead of first/last | First 200 games, Last 20 games, first 6 games 2012, games 50-100, games 50-100 reversed
