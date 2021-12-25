@@ -40,6 +40,7 @@ Shot On | Skater stats shooting against a specific goalie. Like all queries defa
 National Game/USA National Game/CAN National Game | Stats in games broadcasted nationally, or only nationally in the United States/Cananda. By default I skip games nationally televised on NHL Network and ESPN+ since I don't think most people consider those "national broadcasts" | national-game, usa-national-game, can-national-game
 TV Network | Stats in games broadcasted on certain TV/Radio networks | tv-network:NBC, tv-network:NBC-NBCSN
 Winning/Losing/Playoff Opponents | Can only include games against teams that ended up having a winning record, losing record, or made the playoffs at the end of the season | winning-opponents, losing-opponents, 2010-2014 playoff-opponents
+Team/Opponent Head Coach | Games played for or against a certain head coach | team-head-coach:(boudreau), opponent-head-coach:(laviolette)
 Opponent Standings/Goals/Goals Allowed Ranking | Can only include games against teams that had a top standings, goals, or goals allowed ranking at the end of the season. Can also be reversed to bring back the worst teams | opponent-standings-rank:10, opponent-goals-rank:5-10, opponent-goals-allowed-rank:5-15, opponent-standings-rank:10:reverse
 Special Stats | Along with the special stats mentioned on the main page, there are some specific to the MLB | show-advanced, show-star
 
