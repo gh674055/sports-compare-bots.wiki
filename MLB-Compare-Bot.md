@@ -53,7 +53,6 @@ Hit Location | Only include balls hit to a specific position | hit-location:LF, 
 On Field With/Against | Stats when a player is on field with another player or against another player | on-field-with:(SS=lindor), on-field-against:(trout)
 Playing condition | Condition/weather related splits, based on the weather at game start | grass, artificial, rain, clear, temperature:90, wind:10-20 
 Caught By | Pitcher splits based on the catcher | caught-by:(gary sanchez), caught-by:(higgy)
-Umpire | Splits based on the umpire or home plate umpire | umpire:(Joe West), home-plate-umpire:(Joe West)
 Pitch Type | Splits based on pitch type | fastball, breaking, offspeed, four-seam, curveball, knuckle-ball
 Statcast | Query options related to statcast data | pitch-speed:100, pitch-spin:min-2300, exit-velocity:100, hit-distance:400, launch-angle:10-15
 Opponent Standings/Runs/Runs Allowed Ranking | Can only include games against teams that had a top standings, runs, or runs allowed ranking at the end of the season. Can also reverse the ranking to bring back the worst teams | opponent-standings-rank:10, opponent-runs-rank:5-15, opponent-runs-allowed-rank:3-5, opponent-standings-rank:10:reverse
