@@ -62,9 +62,9 @@ Save Situation | Only include games the player entered in a save situation or no
 Event Time | Stats that occurred during a certain time frame | event-time:(3PM-5PM ET), event-time:(10:30PM-11:00PM PT)
 Local Event Time | Stats that occurred during a certain time frame, in the time zone the game is in | local-event-time:3PM-5PM, event-time:10:30PM-11:00PM
 Day After Pitching/Hitting | Get batting stats the day after pitching, or pitching stats the day after hitting | day-after-pitching, 2021 day-after-hitting
-Hitting/Pitching | By default stats are brought up based on the position of the first dude, but you override this by putting "batting" or "pitching" anywhere in the query | batting, 2010 to 2019 pitching
-Game/Season Position | Get full games/seasons a player played a certain position. Can specifically get the "primary" position, which for games is the first position they played and for seasons is the position they played the post. | game-position:2B, season-position:2-3, primary-game-position:OF, primary-season-position:IF
 Activated From IL | Stats on days the player is activated from the IL | activated-from-IL
+Game/Season Position | Get full games/seasons a player played a certain position. Can specifically get the "primary" position, which for games is the first position they played and for seasons is the position they played the post. | game-position:2B, season-position:2-3, primary-game-position:OF, primary-season-position:IF
+Hitting/Pitching | By default stats are brought up based on the position of the first dude, but you override this by putting "batting" or "pitching" anywhere in the query | batting, 2010 to 2019 pitching
 Special Stats | Along with the special stats mentioned on the main page, there are some specific to the MLB | show-statcast, show-run-support
 
 # Examples
