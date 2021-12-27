@@ -13,6 +13,13 @@ These query options will only work with the MLB Compare Bot. Options that work w
 
 Type| Explanation | Examples
 ---|---|----
+Time | Can have any comparison only include day or night games | day, 2016 night
+Team League | Can have any comparison only include playing for a certain league	| team-league:NL, 2010-2014 team-league:AL
+Opponent League	| Can have any comparison only include playing against a certain league	| opponent-league:NL, 2010-2014 opponent-league:AL
+Interleague/Intraleague	| Can have any comparison only include interleague or intraleague games	| Interleague, Intraleague
+Team Division | Can have any comparison only include playing a certain division	| team-division:NL-East, 2010-2014 team-divsion:AL-West
+Opponent Division | Can have any comparison only include playing against a certain division | opponent-division:NL-East, 2010-2014 opponent-divsion:AL-West
+Interdivision/Intradivision | Can have any comparison only include interdivision or intradivision games	| Interdivision, Intradivision
 Batting Against | Batter stats against a specific pitcher. Like all queries default will be regular season only | batting-against:(kershaw), 2021 batting-against:(cole) including playoffs
 Pitching Against | Pitching stats against a specific batter. Like all queries default will be regular season only | pitching-against:(trout), 2021 pitching-against:(betts) including playoffs
 Batting/Pitching Against First/Last Name | Batting/Pitching stats facing players with a certain first/last name | batting-against-first-name:(will), pitching-against-last-name:(smith)
