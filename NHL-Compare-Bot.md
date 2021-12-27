@@ -77,6 +77,7 @@ Any queries that require going deeper than the game level (stats by period/score
 * TOI/Shift related data will only start working in 2007
 * TOI data will often be slightly different than what you see on other sites like Natural Stat Trick. Often times the HTML Shift reports will have "bad data", and each site seems to have their own way to try to fix the data up. I try my best here but NST definitely does it better. Usually this is only a couple second differences
 * Will be significantly slower than normal features
+* You get more advanced stats with play by play data (Relative stats, more possession stats, etc). You can turn any query into a play by play query by adding "show-advanced"
 
 # Relative stats
 Every site does relative stats differently so numbers will often not match up to other places. The way I do them are:
