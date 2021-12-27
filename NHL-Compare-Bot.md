@@ -68,7 +68,7 @@ They don't calculate adjusted stats on a game by game basis or in the playoffs, 
 For some of the Hockey Reference goalie stats (GSAA, GA-) often I will get different numbers than Hockey Reference. Half the time I have no idea what they are doing for stats like GSAA, often times the career number is nowhere near just adding up the individual season numbers. Typically these numbers end up matching up with sites like Natural Stat Trick, they always calculate GSAA by adding up the individual seasons
 
 # Play by play data
-Any queries that require going deeper than the game level (stats by period/score/time remaining/strength, on-ice stats, etc.) require pulling in play by play data. These are handled much differently than standard queries. Data is manually compiled from the NHL API HTML reports instead of pulled directly from the NHL. Because of this there are a few things to keep an eye on
+Any queries that require going deeper than the game level (stats by period/score/time remaining/strength, on-ice stats, etc.) require pulling in play by play data. These are handled much differently than standard queries. Data is manually compiled from the NHL API HTML reports instead of pulled directly from the NHL stats page. Because of this there are a few things to keep an eye on
 
 * Stats that require on-ice goal data will only start working in 2000 (+/-, GF/GA, 5v5 stats, etc.)
 * Shot and faceoff related stats will only start working in 2003 (thus goalie stats are pretty much useless before then)
