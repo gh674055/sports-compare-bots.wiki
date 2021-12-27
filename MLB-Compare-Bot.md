@@ -13,7 +13,6 @@ These query options will only work with the MLB Compare Bot. Options that work w
 
 Type| Explanation | Examples
 ---|---|----
-Series Game | Only grab certain playoff series games | series-game:7, series-game:1-4
 Time | Can have any comparison only include day or night games | day, 2016 night
 Team League | Can have any comparison only include playing for a certain league	| team-league:NL, 2010-2014 team-league:AL
 Opponent League	| Can have any comparison only include playing against a certain league	| opponent-league:NL, 2010-2014 opponent-league:AL
