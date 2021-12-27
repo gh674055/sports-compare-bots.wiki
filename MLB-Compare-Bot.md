@@ -21,8 +21,6 @@ Interleague/Intraleague	| Can have any comparison only include interleague or in
 Team Division | Can have any comparison only include playing a certain division	| team-division:NL-East, 2010-2014 team-divsion:AL-West
 Opponent Division | Can have any comparison only include playing against a certain division | opponent-division:NL-East, 2010-2014 opponent-divsion:AL-West
 Interdivision/Intradivision | Can have any comparison only include interdivision or intradivision games	| Interdivision, Intradivision
-National Game | Stats in games broadcasted nationally. By default I skip games nationally televised on MLB Network, ESPN+, Twitter, YouTube, and Facebook since I don't think most people consider those "national broadcasts" | national-game
-TV/Radio Network | Stats in games broadcasted on certain TV/Radio networks | tv-network:ESPN, tv-network:ESPN-ESPN2, radio-network:WFAN
 Batting Against | Batter stats against a specific pitcher. Like all queries default will be regular season only | batting-against:(kershaw), 2021 batting-against:(cole) including playoffs
 Pitching Against | Pitching stats against a specific batter. Like all queries default will be regular season only | pitching-against:(trout), 2021 pitching-against:(betts) including playoffs
 Batting/Pitching Against First/Last Name | Batting/Pitching stats facing players with a certain first/last name | batting-against-first-name:(will), pitching-against-last-name:(smith)
@@ -61,6 +59,8 @@ Opponent AVG/OBP/SLG/OPS/wRC+/ERA- Ranking | The same ranking can be done for AV
 Save Situation | Only include games the player entered in a save situation or non save situation | save-situation, 2018 non-save-situation
 Event Time | Stats that occurred during a certain time frame | event-time:(3PM-5PM ET), event-time:(10:30PM-11:00PM PT)
 Local Event Time | Stats that occurred during a certain time frame, in the time zone the game is in | local-event-time:3PM-5PM, event-time:10:30PM-11:00PM
+National Game | Stats in games broadcasted nationally. By default I skip games nationally televised on MLB Network, ESPN+, Twitter, YouTube, and Facebook since I don't think most people consider those "national broadcasts" | national-game
+TV/Radio Network | Stats in games broadcasted on certain TV/Radio networks | tv-network:ESPN, tv-network:ESPN-ESPN2, radio-network:WFAN
 Day After Pitching/Hitting | Get batting stats the day after pitching, or pitching stats the day after hitting | day-after-pitching, 2021 day-after-hitting
 Activated From IL | Stats on days the player is activated from the IL | activated-from-IL
 Game/Season Position | Get full games/seasons a player played a certain position. Can specifically get the "primary" position, which for games is the first position they played and for seasons is the position they played the post. | game-position:2B, season-position:2-3, primary-game-position:OF, primary-season-position:IF
