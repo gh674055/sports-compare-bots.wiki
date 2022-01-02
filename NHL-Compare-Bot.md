@@ -13,7 +13,7 @@ These query options will only work with the NHL Compare Bot. Options that work w
 
 Type| Explanation | Examples
 ---|---|----
-Time | Can have any comparison only include games based on time. Morning games are before noon eastern, early afternoon games before 3, late afternoon games before 6, night games after 6 | morning, early-afternoon, late-afternoon, night
+Time | Can have any comparison only include games based on time. Morning games are before noon, early afternoon games before 3, late afternoon games before 6, night games after 6. Times are in the time zone the game is played in | morning, early-afternoon, late-afternoon, night
 Team Conference | Can have any comparison only include playing for a certain league| team-conference:Eastern, 2010-2014 team-conference:Western
 Opponent Conference  | Can have any comparison only include playing against a certain conference | opponent-conference:Eastern, 2010-2014 opponent-conference:Western
 Interconference/Intraconference	| Can have any comparison only include interconference or intraconference games	| Interconference, Intraconference
