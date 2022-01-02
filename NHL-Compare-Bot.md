@@ -27,7 +27,8 @@ Score | Splits based on the score/score margin/score difference at the time of t
 Strength | Splits based on player strength | 5v5, 5v3, 3v5, even-strength, power-play, short-handed, team-goalie-pulled, opponent-goalie-pulled
 Unassisted | How many unassisted goals a player has | Unassisted
 Event Time | Stats that occurred during a certain time frame. Will only work from 2010 on. Note this uses a different data source than everything else, numbers may be slightly different | event-time:(3PM-5PM ET), event-time:(10:30PM-11:00PM PT)
-Local Event Time | Same as event time, but time will be in the time zone the game took place in | local-event-time:3PM-5PM, event-time:10:30PM-11:00PM
+Local Event Time | Same as event time, but time will be in the time zone the game took place in | local-event-time:3PM-5PM, local-event-time:10:30PM-11:00PM
+Team/Opponent Event Time | Same as event time, but time will be in the time zone of the player's team or opponent's home stadium | team-event-time:3PM-5PM, opponent-event-time:10:30PM-11:00PM
 First/Last Minutes/Shots | Stats over a players first/last X minutes or shots | First 1000 minutes, last 100 shots
 First/Last Minutes/Shots Shortcuts | Perform the comparison based on whichever player has the least amount of minutes or shots | first-shots, last-minutes
 On Ice With/Against | Stats when a player is on ice with certain teammates or against certain opponents. Relative stats are the player with/against the other players vs the rest of the team with/against the other players. | on-ice-with:(malkin), on-ice-against:(malkin)
