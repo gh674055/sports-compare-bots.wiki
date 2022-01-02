@@ -57,7 +57,8 @@ Opponent Standings/Runs/Runs Allowed Ranking | Can only include games against te
 Opponent AVG/OBP/SLG/OPS/wRC+/ERA- Ranking | The same ranking can be done for AVG, OBP, SLG, OPS, wRC+ or ERA-. The "+" in wRC+ must be escaped | opponent-avg-rank:10, opponent-wrc\\+-rank:3-5, opponent-era--rank:5:reverse
 Save Situation | Only include games the player entered in a save situation or non save situation | save-situation, 2018 non-save-situation
 Event Time | Stats that occurred during a certain time frame | event-time:(3PM-5PM ET), event-time:(10:30PM-11:00PM PT)
-Local Event Time | Stats that occurred during a certain time frame, in the time zone the game is in | local-event-time:3PM-5PM, event-time:10:30PM-11:00PM
+Local Event Time | Stats that occurred during a certain time frame, in the time zone the game is in | local-event-time:3PM-5PM, local-event-time:10:30PM-11:00PM
+Team/Opponent Event Time | Stats that occurred during a certain time frame, in the time zone of the player's team or opponent's home stadium | team-event-time:3PM-5PM, opponent-event-time:10:30PM-11:00PM
 National Game | Stats in games broadcasted nationally. By default I skip games nationally televised on MLB Network, ESPN+, Twitter, YouTube, and Facebook since I don't think most people consider those "national broadcasts" | national-game
 TV/Radio Network | Stats in games broadcasted on certain TV/Radio networks | tv-network:ESPN, tv-network:ESPN-ESPN2, radio-network:WFAN
 Day After Pitching/Hitting | Get batting stats the day after pitching, or pitching stats the day after hitting | day-after-pitching, 2021 day-after-hitting
