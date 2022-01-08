@@ -44,7 +44,7 @@ TV Network | Stats in games broadcasted on certain TV/Radio networks | tv-networ
 Winning/Losing/Playoff Opponents | Can only include games against teams that ended up having a winning record, losing record, or made the playoffs at the end of the season | winning-opponents, losing-opponents, 2010-2014 playoff-opponents
 Team/Opponent Head Coach | Games played for or against a certain head coach | team-head-coach:(bruce boudreau), opponent-head-coach:(laviolette)
 Opponent Standings/Goals/Goals Allowed Ranking | Can only include games against teams that had a top standings, goals, or goals allowed ranking at the end of the season. Can also be reversed to bring back the worst teams | opponent-standings-rank:10, opponent-goals-rank:5-10, opponent-goals-allowed-rank:5-15, opponent-standings-rank:10:reverse
-Special Stats | Along with the special stats mentioned on the main page, there are some specific to the MLB | show-advanced, show-star
+Special Stats | Along with the special stats mentioned on the main page, there are some specific to the MLB | show-advanced, show-star, show-penalty
 
 # Examples
 Examples of stuff that only works with the MLB Compare Bot. Generic example can be found on the main page
