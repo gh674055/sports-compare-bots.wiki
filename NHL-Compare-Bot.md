@@ -73,7 +73,7 @@ For some of the Hockey Reference goalie stats (GSAA, GA-) often I will get diffe
 # Play by play data
 Any queries that require going deeper than the game level (stats by period/score/time remaining/strength, on-ice stats, etc.) require pulling in play by play data. These are handled much differently than standard queries. Data is manually compiled from the NHL API HTML reports instead of pulled directly from the NHL stats page. Because of this there are a few things to keep an eye on
 
-* Stats that require on-ice goal data will only start working in 2001 (+/-, GF/GA, 5v5 stats, etc.). The API does have data starting in 1999, but in 1999 and 2000 the data is very often broken. So I decided to start in 2001
+* Stats that require on-ice goal data will only start working in 2001 (+/-, GF/GA, 5v5 stats, etc.). The API does have data starting in 1999, but in 1999 and 2000 the data is very often missing/broken. So I decided to start in 2001
 * Shot and faceoff related stats will only start working in 2003 (thus goalie stats are pretty much useless before then)
 * Takeaways, giveaways, hits, and blocks will only start working in 2005
 * The rest of the on-ice data will start working in 2007 (CF/CA, PDO, etc)
