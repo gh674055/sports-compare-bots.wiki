@@ -88,7 +88,7 @@ Official | Various splits based on the game official | official:(ed hochuli), re
 Moon Phase | Stats on days with a given moon phase as of 7 PM ET. For Full/New/First Quarter/Third Quarter moons that occur in the morning, we will also include the previous day | full-moon, waxing-gibbous
 Negation | Options can be negated, pulling back only results which don't match the option.| Not O:BAL, Not playing-with:(peyton manning), not 2015
 Combination | Can combine options together | stanley cup + conference finals, summer + fall, tuesday + thursday + saturday
-Difference | Can also find the difference between options. For example finding out how much better a player does at home vs away. This will do percent change, so you'd get the percent increase in a player's home stats vs away | home diff away
+Difference | Can also find the difference between options. For example finding out how much better a player does at home vs away. This will do percent change, so you'd get the percent increase in a player's home stats vs away. Only makes sense doing 2 values | home diff away
 Best/Worst Seasons | Special mode where you'll see the best/worst season stretch the player had for each stat. The stretches can be different for each stat | show-best-season, show-worst-season:3
 Seasons Leading | Special mode where you'll see how often a player led the league, or finished in the top X, of each stat. Only works up to top 10 | show-seasons-leading, show-seasons-leading:5
 Blind Comparisons | Special mode where you can hide the name of the players, the date range the players played, the query ran, or a combination of the three | hide-names hide-dates hide-query
