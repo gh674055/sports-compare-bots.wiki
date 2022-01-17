@@ -32,7 +32,7 @@ Team/Opponent Event Time | Same as event time, but time will be in the time zone
 First/Last Minutes/Shots | Stats over a players first/last X minutes or shots | First 1000 minutes, last 100 shots
 First/Last Minutes/Shots Shortcuts | Perform the comparison based on whichever player has the least amount of minutes or shots | first-shots, last-minutes
 On Ice With/Against | Stats when a player is on ice with certain teammates or against certain opponents. Relative stats are the player with/against the other players vs the rest of the team with/against the other players. | on-ice-with:(malkin), on-ice-against:(malkin)
-On Line With/Against | Only difference between this and On Ice is the relative stats. These will now by the player with/against the other players vs none of the involved players on ice. Really only makes sense for on ice, and is how NST handles them | on-line-with:(malkin), on-line-against:(malkin)
+On Line With/Against | Only difference between this and On Ice is the relative stats. These are now stats with the line on the ice vs the line off the ice (meaning any of the players on the line are off). Really only makes sense for on ice, and is how NST handles them | on-line-with:(malkin), on-line-against:(malkin)
 Assisted By/On | How often a player is assisted by another player, or how often they assist on another player | assisted-by:(mcdavid), assisted-on:(mcdavid)
 Assisted By/On | How often a player is assisted by another player, or how often they assist on another player | assisted-by:(mcdavid), assisted-on:(mcdavid)
 Points With | How often a player is involved on points with another player, either assists or goals | points-with:(mcdavid)
