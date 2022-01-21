@@ -79,7 +79,7 @@ Any queries that require going deeper than the game level (stats by period/score
 * The rest of the on-ice data will start working in 2007 (CF/CA, PDO, etc)
 * TOI/Shift related data will only start working in 2007
 * TOI data will often be slightly different than what you see on other sites like Natural Stat Trick, especially when it comes to TOI numbers based on strength. There are a few different potential sources for TOI data from the NHL API, and often times these sources will have "bad data". Each site seems to have their own way to try to fix the data up. I try my best here but NST definitely does it better. Usually this is only a couple minute differences, and out of all the sites my numbers usually end up being almost exactly the same as Evolving Hockey
-* There will occasionally be games that are missing or broken in the API reports. If a game is missing you'll see a * in the GP column (or a * in the TOI column if just shift data was missing), and data from that game will be missing. If a game is broken the stats for that game may end up being wrong
+* There will occasionally be games that are missing or broken in the API reports. If a game is missing you'll see a * in the GP column (or a * in the TOI column if just shift data was missing), and data from that game will be missing. If a game is broken the stats for that game may end up being wrong. Much more common pre 2007
 * Will be significantly slower than normal features
 * You get more advanced stats with play by play data (Relative stats, more possession stats, etc). You can turn any query into a play by play query by adding "show-advanced"
 
