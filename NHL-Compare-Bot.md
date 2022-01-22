@@ -87,4 +87,4 @@ Any queries that require going deeper than the game level (stats by period/score
 Every site does relative stats differently so numbers will often not match up to other places. The way I do them are:
 
 * In general stats will be the player on ice vs off ice, including all of the qualifiers in the query. If you do a players 5v5 stats in the third period with less than a minute to go of a tied game, it'll be numbers with him on the ice in that scenario vs off the ice in the same scenario.
-* Stats will only be relative to games the player played in, games that a player didn't play in are skipped. Every site seems to do this one differently but its much easier for me that way 
+* Stats will only be relative to games the player played in, games that a player didn't play in are skipped. Every site seems to do this one differently but I feel like this way makes the most sense (and it's much easier for me) 
