@@ -30,7 +30,7 @@ Facing Stat Percent | Splits facing batters/pitchers ranked by a certain stat pe
 First/Last Plate Appearances/Innings Pitched | See a players stats over their first/last plate appearances, at bats, innings pitched, batters faced, or pitches thrown | first 1000 plate-appearances, last 2000 at-bats, first 100 innings, last 500 batters-faced, first 500 pitches
 First/Last Plate Appearances/Innings Pitched Shortcuts | Perform the comparison based on whichever player has the least amount of plate appearances, innings pitched, etc. | first-plate-appearances, last-innings, first-pitches
 Event Stat | Can be used to see how long it took a player to hit 400 HR, or throw 1000 Ks, etc | first 400 HR, first 1000 K, last 10 HR
-Platoon | Platoon splits. Note that this can get messed up in the rare case a batter/pitcher is pulled mid at bat | facing-righty, facing-lefty, batting-righty, pitching-lefty
+Platoon | Platoon splits. Note there is a small chance this get messed up if a batter/pitcher is pulled mid at bat | facing-righty, facing-lefty, batting-righty, pitching-lefty
 Position | Splits by position at the time of the at bat. Similar to BRef in that we count PH/PR as separate positions, but we don't have the idea of a "as PH for DH" position. Pinch-hitting for the DH just counts as PH | position:2B, position:2-3, position:OF, position:IF, pinch-hitting
 Inning | Splits by inning | first-inning, ninth-inning, inning:7-9, extra-innings, last-inning
 Bottom/Top Inning | Splits by bottom/top inning | top-inning, bottom-inning
