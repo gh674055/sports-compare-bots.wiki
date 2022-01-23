@@ -59,7 +59,7 @@ Save Situation | Only include games the player entered in a save situation or no
 Event Time | Stats that occurred during a certain time frame | event-time:(3PM-5PM ET), event-time:(10:30PM-11:00PM PT)
 Local Event Time | Stats that occurred during a certain time frame, in the time zone the game is in | local-event-time:3PM-5PM, local-event-time:10:30PM-11:00PM
 Team/Opponent Event Time | Stats that occurred during a certain time frame, in the time zone of the player's team or opponent's home stadium | team-event-time:3PM-5PM, opponent-event-time:10:30PM-11:00PM
-Event Type | Only pick up events of a certain type, or more commonly using negation to exclude events of a certain type. Like a player's stats excluding strikeouts | not strikeout, insidetheparkhomerun, catcherinterf
+Event Type | Only pick up events of a certain type, or more commonly using negation to exclude events of a certain type. Like a player's stats excluding strikeouts | not strikeout, insidetheparkhomerun, catcherinterf, batter-reached-base
 National Game | Stats in games broadcasted nationally. By default I skip games nationally televised on MLB Network, ESPN+, Twitter, YouTube, and Facebook since I don't think most people consider those "national broadcasts" | national-game
 TV/Radio Network | Stats in games broadcasted on certain TV/Radio networks | tv-network:ESPN, tv-network:ESPN-ESPN2, radio-network:WFAN
 Day After Pitching/Hitting | Get batting stats the day after pitching, or pitching stats the day after hitting | day-after-pitching, 2021 day-after-hitting
