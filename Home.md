@@ -49,8 +49,8 @@ Elimination/Clinching/Winner Take All | Only grab elimination, clinching, or win
 Ahead/Behind/Even In Series | Only playoff games the player's team was ahead, behind, or even in the series (doesn't work for NFL) | ahead-in-series, behind-in-series, last 3 years even-in-series
 Location | Can have any comparison only be for home/away games| away, 2016 away, last 10 home starts
 Arena/Stadium | Only include games played in a specific arena. | stadium:(fenway park), 2012 arena:(nassau coliseum), stadium:(gillette)
-Game Detailed Location | Splits based on the location the game was played in. Countries use the two letter abbreviation. States only work for the US and CA (provinces). Time zones are tzdata names with the underscore replaced with dashes | country:JP, state:CA, city:(New York), time-zone:America/New-York
-Team/Opponent Detailed Location | Splits based on the location of the player's team or opponent's home stadium | opponent-country:CA, opponent-state:NY, team-city:(Los Angeles), opponent-time-zone:America/Los-Angeles
+Game Detailed Location | Splits based on the location the game was played in. Countries use the two letter abbreviation. States only work for the US and CA (provinces). Time zones use tzdata names | country:JP, state:CA, city:(New York), time-zone:America/New_York
+Team/Opponent Detailed Location | Splits based on the location of the player's team or opponent's home stadium | opponent-country:CA, opponent-state:NY, team-city:(Los Angeles), opponent-time-zone:America/Los_Angeles
 Start Time | Splits based on the start time of the game. Time zone options are ET, CT, MT, and PT. | start-time:(2PM-6PM ET), start-time:(7:45PM-9:30PM PT)
 Local Start Time | Splits based on the start time of the game, in the time zone the game was played in | local-start-time:2PM-6PM, local-start-time:7:45PM-9:30PM
 Team/Opponent Start Time | Splits based on the start time of the game, in the time zone of the player's team or opponent's home stadium | team-start-time:2PM-6PM, opponent-start-time:7:45PM-9:30PM 
