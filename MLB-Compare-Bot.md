@@ -13,7 +13,7 @@ These query options will only work with the MLB Compare Bot. Options that work w
 
 Type| Explanation | Examples
 ---|---|----
-Time | Can have any comparison only include day or night games. This uses whatever baseball reference indicates for each game, except for live/playoff games because BRef doesn't have a page where they list those. For live/playoff games we use what mlb.com indicates instead. Keep this in mind as sometimes they will differ for the same game | day, 2016 night
+Time | Can have any comparison only include day or night games. This uses whatever baseball reference indicates for each game, except for live games since baseball reference doesn't do those. For live games we use what mlb.com indicates instead. Keep this in mind as sometimes they will differ for the same game | day, 2016 night
 Team League | Can have any comparison only include playing for a certain league	| team-league:NL, 2010-2014 team-league:AL
 Opponent League	| Can have any comparison only include playing against a certain league	| opponent-league:NL, 2010-2014 opponent-league:AL
 Interleague/Intraleague	| Can have any comparison only include interleague or intraleague games	| Interleague, Intraleague
