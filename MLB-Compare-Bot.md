@@ -32,7 +32,7 @@ First/Last Plate Appearances/Innings Pitched Shortcuts | Perform the comparison 
 Event Stat | Can be used to see how long it took a player to hit 400 HR, or throw 1000 Ks, etc | first 400 HR, first 1000 K, last 10 HR
 Platoon | Platoon splits. Note there is a small chance this get messed up if a batter/pitcher is pulled mid at bat | facing-righty, facing-lefty, batting-righty, pitching-lefty
 Position | Splits by position at the time of the at bat. Similar to BRef in that we count PH/PR as separate positions, but we don't have the idea of a "as PH for DH" position. Pinch-hitting for the DH just counts as PH | position:2B, position:2-3, position:OF, position:IF, pinch-hitting
-PH For Position | Splits based on pinch hitting for a certain position. Mostly use this to get the BRef "as DH" split, as it includes both hitting as the DH and pinch hitting as the DH  | ph-for-position:DH + position:DH
+PH For Position | Splits based on pinch hitting for a certain position. Mostly use this to get the BRef "as DH" split, as this is the one position they include both hitting as the DH and pinch hitting as the DH  | position:DH + ph-for-position:DH
 Inning | Splits by inning | first-inning, ninth-inning, inning:7-9, extra-innings, last-inning
 Bottom/Top Inning | Splits by bottom/top inning | top-inning, bottom-inning
 Inning Stat | Can see how many innings a player had a certain stat. This could be used to see how many immaculate innings a pitcher has thrown, or how often a batter has had multiple hits in the same inning | inning-stat:IP inning-stat:BF=9 innning-stat:K=3 inning-stat:Pit=9, inning-stat:H=2
