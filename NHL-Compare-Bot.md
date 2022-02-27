@@ -41,6 +41,7 @@ Points With | How often a player is involved on points with another player, eith
 Faceoff Against | Faceoff stats against a specific opponent | faceoff-against:(crosby)
 Shot On | Skater stats shooting against a specific goalie. Like all queries default will be regular season only | shot-on:(price), 2020 shot-on:(helle) including playoffs
 Shot By | Goalie stats facing shots from a specific skater. Like all queries default will be regular season only | shot-by:(ovechkin), 2020 shot-by:(auston matthews) including playoffs
+Game Winning | Only game winning goals/assists/points | game-winning
 National Game/USA National Game/CAN National Game | Stats in games broadcasted nationally, or only nationally in the United States/Cananda. By default I skip games nationally televised on NHL Network and ESPN+ since I don't think most people consider those "national broadcasts" | national-game, usa-national-game, can-national-game
 TV Network | Stats in games broadcasted on certain TV/Radio networks | tv-network:NBC, tv-network:NBC-NBCSN
 Winning/Losing/Playoff Opponents | Can only include games against teams that ended up having a winning record, losing record, or made the playoffs at the end of the season | winning-opponents, losing-opponents, 2010-2014 playoff-opponents
