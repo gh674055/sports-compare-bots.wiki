@@ -91,6 +91,6 @@ Any queries that require going deeper than the game level (stats by period/score
 # Relative stats
 Every site does relative stats differently so numbers will often not match up to other places. The way I do them are:
 
-* In general stats will be the player on ice vs off ice, including all of the qualifiers in the query. If you do a players 5v5 stats in the third period with less than a minute to go of a tied game, it'll be numbers with him on the ice in that scenario vs off the ice in the same scenario.
+* In general stats will be the player on ice vs off ice including all of the qualifiers in the query. If you do a players 5v5 stats in the third period with less than a minute to go of a tied game, it'll be numbers with him on the ice in that scenario vs off the ice in the same scenario.
 * Stats will only be relative to games the player played in, games that a player didn't play in are skipped. Every site seems to do this one differently but I feel like this way makes the most sense (and it's much easier for me)
-* TmTOI% refers to the percentage of the player's ice time vs the teams total ice time. For example if you query on 5v5 stats and this shows 30%, it means the player was on ice for 30% of his team's 5v5 ice time (only including games the player played in).
+* TmTOI% refers to the percentage of the player's ice time vs the teams total ice time including all of the qualifiers in the query. For example if you query on 5v5 stats and this shows 30%, it means the player was on ice for 30% of his team's 5v5 ice time (only including games the player played in).
