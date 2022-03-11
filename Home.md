@@ -48,9 +48,9 @@ Series Game | Only grab certain playoff series games (doesn't work for NFL) | se
 Elimination/Clinching/Winner Take All | Only grab elimination, clinching, or winner take all playoff games (doesn't work for NFL) | elimination, clinching, elimination-or-clinching, winner-take-all, last 3 years elimination
 Ahead/Behind/Even In Series | Only playoff games the player's team was ahead, behind, or even in the series (doesn't work for NFL) | ahead-in-series, behind-in-series, last 3 years even-in-series
 Location | Can have any comparison only be for home/away games| away, 2016 away, last 10 home starts
-Arena/Stadium | Only include games played in a specific arena. | stadium:(fenway park), 2012 arena:(nassau coliseum), stadium:(gillette)
-Game Detailed Location | Splits based on the location the game was played in. Countries use the two letter abbreviation. States only work for the US and CA (provinces). Specific time zones use tzdata names | country:JP, state:CA, city:(New York), eastern-time-zone, central-time-zone, pacific-time-zone, time-zone:America/New_York
-Team/Opponent Detailed Location | Splits based on the location of the player's team or opponent's home stadium | opponent-country:CA, opponent-state:NY, team-city:(Los Angeles), team-pacific-time-zone, opponent-time-zone:America/Los_Angeles
+Arena/Stadium | Only include games played in a specific arena(s). | stadium:(fenway park), 2012 arena:(nassau coliseum), stadium:(gillette~lambeau)
+Game Detailed Location | Splits based on the location the game was played in. Countries use the two letter abbreviation. States only work for the US and CA (provinces). Specific time zones use tzdata names | country:JP, state:CA, city:(New York), city:(Los Angeles~San Francisco), eastern-time-zone, central-time-zone, pacific-time-zone, time-zone:America/New_York
+Team/Opponent Detailed Location | Splits based on the location of the player's team or opponent's home stadium | team-country:CA, opponent-state:NY, team-city:(New York), opponent-city:(Los Angeles~San Francisco), team-pacific-time-zone, opponent-time-zone:America/Los_Angeles
 Start Time | Splits based on the start time of the game. Time zone options are ET, CT, MT, and PT. | start-time:(2PM-6PM ET), start-time:(7:45PM-9:30PM PT)
 Local Start Time | Splits based on the start time of the game, in the time zone the game was played in | local-start-time:2PM-6PM, local-start-time:7:45PM-9:30PM
 Team/Opponent Start Time | Splits based on the start time of the game, in the time zone of the player's team or opponent's home stadium | team-start-time:2PM-6PM, opponent-start-time:7:45PM-9:30PM 
@@ -84,7 +84,7 @@ Dates | Can include games that only occurred in an arbitrary list of date |dates
 Holiday | Can bring back games on a certain holiday. Should work with a good amount of US holidays | holiday:(Thanksgiving), holiday:(Fathers Day)
 Birthday | Can have any comparison only include games on a players birthday |Birthday, 2018 Birthday
 Facing Former Team/Franchise | Game facing a player's former team/franchise. Will only count teams a player actually played a game with | facing-former-team, facing-former-franchise
-Official | Various splits based on the game official | official:(ed hochuli), referee:(ed hochuli), linesman:(Greg Devorski), umpire:(Joe West), home-plate-umpire:(Joe West)
+Official | Various splits based on the game official | official:(ed hochuli), referee:(ed hochuli), linesman:(Greg Devorski), umpire:(Joe West), home-plate-umpire:(Joe West~Angel Hernandez)
 Moon Phase | Stats on days with a given moon phase as of 7 PM ET. For Full/New/First Quarter/Third Quarter moons that occur in the morning, we will also include the previous day | full-moon, waxing-gibbous
 Negation | Options can be negated, pulling back only results which don't match the option.| Not O:BAL, Not playing-with:(peyton manning), not 2015
 Combination | Can combine options together | stanley cup + conference finals, summer + fall, tuesday + thursday + saturday
