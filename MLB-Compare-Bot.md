@@ -20,10 +20,10 @@ Interleague/Intraleague	| Can have any comparison only include interleague or in
 Team Division | Can have any comparison only include playing a certain division	| team-division:NL-East, 2010-2014 team-divsion:AL-West
 Opponent Division | Can have any comparison only include playing against a certain division | opponent-division:NL-East, 2010-2014 opponent-divsion:AL-West
 Interdivision/Intradivision | Can have any comparison only include interdivision or intradivision games	| Interdivision, Intradivision
-Batting Against | Batter stats against a specific pitcher. Like all queries default will be regular season only | batting-against:(kershaw), 2021 batting-against:(cole) including playoffs
-Pitching Against | Pitching stats against a specific batter. Like all queries default will be regular season only | pitching-against:(trout), 2021 pitching-against:(betts) including playoffs
-Batting/Pitching Against First/Last Name | Batting/Pitching stats facing players with a certain first/last name | batting-against-first-name:(will), pitching-against-last-name:(smith)
-Facing | Shorthand for batting/pitching against. If the comparison is for batter stats, it'll be pitching against. Otherwise it'll be batting against | facing:(kershaw), 2021 facing:(betts) including playoffs, facing-first-name:(will)
+Batting Against | Batter stats against a specific pitcher(s). Like all queries default will be regular season only | batting-against:(kershaw), 2021 batting-against:(gerrit cole~verlander) including playoffs
+Pitching Against | Pitching stats against a specific batter. Like all queries default will be regular season only | pitching-against:(trout), 2021 pitching-against:(betts~juan soto) including playoffs
+Batting/Pitching Against First/Last Name | Batting/Pitching stats facing players with a certain first/last name(s) | batting-against-first-name:(will), pitching-against-last-name:(smith~sanchez)
+Facing | Shorthand for batting/pitching against. If the comparison is for batter stats, it'll be pitching against. Otherwise it'll be batting against | facing:(kershaw), 2021 facing:(betts) including playoffs, facing-first-name:(will~mike)
 Facing Stat | Splits facing batters/pitchers with a certain stat. Like stats against batters with an OPS over .800 or against pitcher with an ERA under 3 for that season. Defaults to only qualified players | facing-stat:OPS=0.800, facing-stat:ERA=min-3
 Facing Stat Rank | Splits facing batters/pitchers ranked by a certain stat. Like stats against batters in the top 5 in OPS or against pitchers in the top 10 in ERA for that season. Can be reversed to bring back the worst in the ranking. Defaults to only qualified players | facing-stat-rank:OPS=5, facing-stat-rank:ERA=10, facing-stat-rank-reversed:OPS=5
 Facing Stat Percent | Splits facing batters/pitchers ranked by a certain stat percent. Like stats against batters in the top 5% in OPS or against pitchers in the top 10% in ERA for that season. Can be reversed to bring back the worst in the ranking. Defaults to only qualified players | facing-stat-percent:OPS=5, facing-stat-percent:ERA=10, facing-stat-percent-reversed:OPS=5
@@ -47,11 +47,11 @@ Time Through Lineup/Facing Opponent | Splits based on the number of times throug
 Facing Starter | Splits when facing a starter or reliever | facing-starter, 2021 not facing-starter
 Pitch Count/Innings Pitched | Splits after throwing a certain number of pitches or innings | pitch-count:90, innings-pitched:7
 At Bat Pitch Count | Splits on at bats that go a specific number of pitches | at-bat-pitch-count:3, at-bat-pitch-count:7-MAX
-Batting In Front Of/Behind | Batting splits while appearing in the order in front of or behind a specific player | batting-in-front:(trout), batting-behind:(trout)
+Batting In Front Of/Behind | Batting splits while appearing in the order in front of or behind a specific player(s) | batting-in-front:(trout), batting-behind:(trout~pujols)
 Hit Location | Only include balls hit to a specific position | hit-location:LF, hit-location:SS
-On Field With/Against | Stats when a player is on field with another player or against another player | on-field-with:(SS=lindor), on-field-against:(trout)
+On Field With/Against | Stats when a player is on field with another player or against another player(s) | on-field-with:(SS=lindor), on-field-against:(trout~pujols)
 Playing condition | Condition/weather related splits, based on the weather at game start | grass, artificial, rain, clear, temperature:90, wind:10-20 
-Caught By | Pitcher splits based on the catcher | caught-by:(gary sanchez), caught-by:(higgy)
+Caught By | Pitcher splits based on the catcher | caught-by:(gary sanchez), caught-by:(higgy~austin romine)
 Pitch Type | Splits based on pitch type | fastball, breaking, offspeed, four-seam, curveball, knuckle-ball
 Statcast | Query options related to statcast data | pitch-speed:100, pitch-spin:min-2300, exit-velocity:100, hit-distance:400, launch-angle:10-15
 Opponent Standings/Runs/Runs Allowed Ranking | Can only include games against teams that had a top standings, runs, or runs allowed ranking at the end of the season. Can also reverse the ranking to bring back the worst teams | opponent-standings-rank:10, opponent-runs-rank:5-15, opponent-runs-allowed-rank:3-5, opponent-standings-rank:10:reverse
