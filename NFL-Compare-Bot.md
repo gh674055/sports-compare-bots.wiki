@@ -28,7 +28,7 @@ Before/After Bye | Bring back stats for games that occurred before or after a pl
 Game Before/After Bye | Bring back stats for the specific game that occurred right before or after a players bye game | game-before-bye, game-after-bye
 Winning/Losing/Playoff Opponents | Can only include games against teams that ended up having a winning record, losing record, or made the playoffs at the end of the season | winning-opponents, losing-opponents, 2010-2014 playoff-opponents
 Current Winning/Losing Opponents | Can only include games against teams that had a winning/losing record at the time of the game | current-winning-opponents, current-losing-opponents
-Team/Opponent Head Coach | Games played for or against a certain head coach | team-head-coach:(andy reid), opponent-head-coach:(belichick)
+Team/Opponent Head Coach | Games played for or against a certain head coach(s) | team-head-coach:(andy reid), opponent-head-coach:(belichick~dungy)
 Opponent Points/Points Allowed Ranking | Can only include games against teams that had a top points/points allowed ranking at the end of the season. Can also be reversed to bring back the worst teams| opponent-points-rank:10, opponent-points-allowed-rank:3-5, opponent-points-rank:5:reverse
 Opponent Yards/Yards Allowed Ranking | Can only include games against teams that had a top yards/yards allowed ranking at the end of the season. Can be reversed | opponent-yards-rank:10, opponent-yards-allowed-rank:3-5, opponent-yards-rank:5:reverse
 Opponent Pass/Rush Ranking | The same ranking can be done specifically for rush tds/yards or pass tds/yards | opponent-pass-td-rank:10, opponent-rush-yards-allowed-rank:3-5, opponent-pass-yards-rank:5:reverse
