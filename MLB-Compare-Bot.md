@@ -77,7 +77,7 @@ Command | Explanation | Resulting Image
 !mlbcompare \<Trout>[tying-on-base outs:2 inning:7th-max] | Trout's stats with 2 outs and the game tying runner on base, from the 7th inning on | https://i.imgur.com/xkzvebh.png
 !mlbcompare \<Machado, Tatis Jr>[T:SDP facing:(Bauer)] | Machado and Tatis Jr's stats facing Bauer, only games they played for the Padres | https://i.imgur.com/8gP3Bhq.png
 !mlbcompare \<Acuna Jr>[leading-off-game first-pitch] | Acuna's stats on the first pitch of the game | https://i.imgur.com/7SUTtFO.png
-!mlbcompare \<Gerrit Cole>[T:NYY caught-by:(gary sanchez) opponent-wrc\\+-rank:10, T:NYY not caught-by:(gary sanchez) opponent-wrc\\+-rank:10] | Cole's splits being caught by Gary vs not being caught by Gary, only including games as a yankee against offenses that finished top 10 in wRC+| https://i.imgur.com/GgEyBkM.png
+!mlbcompare \<Gerrit Cole>[T:NYY caught-by:(gary sanchez) facing-stat:OPS=0.8, T:NYY not caught-by:(gary sanchez) facing-stat:OPS=0.8] | Cole's splits being caught by Gary vs not being caught by Gary, as a yankee, only when facing batters with an OPS of 0.800+ | https://i.imgur.com/GgEyBkM.png
 !mlbcompare <soto, acuna jr, tatis jr>[2021 fastball pitch-speed:95] | Each player's stats against 95+ MPH fastballs in 2021 | https://i.imgur.com/m0Ux1Wi.png
 
 # Live Stats
@@ -87,8 +87,6 @@ Stats brought back by the bot will update live before stats are posted to Baseba
 90% of the time stats are coming from Baseball Reference, in which case the stat coverage will match [theirs](https://www.baseball-reference.com/about/coverage.shtml). Some features require data from MLB.com, including any play by play data. Coverage for MLB.com features is much different and covered below
 
 FanGraphs specific stats (Adjusted Stats, wRAA, BRuns, etc.) are calculated manually using the constants/park factors FanGraphs makes publicly available [here](https://www.fangraphs.com/guts.aspx). Since these values are rounded, it is possible for the calculations to be different than what FanGraphs calculates with the accurate values. This should only lead to +/-1 differences outside of comparisons over small ranges with huge values. The biggest issue comes from the rounded park factors, so this should only really happen with the park adjusted stats (BRuns, wRC+, ERA-, and FIP-). With these stats the differences occur fairly often.
-
-Win Probability stats (WPA, cWPA, RE24) are calculated by adding up their numbers in the game logs (for comparisons that require game log data). With rounding occasionally these may be off by a decimal compared to the number on the season page.
 
 I've been able to get Negro League stats into the bot since Baseball Reference has them, but since FanGraphs does not I can't get them into the FanGraphs stats. So if you query on Willie Mays the standard/BRef stats will cover his whole career, but something like wRC+ will exclude his Negro League career (and show an asterisk because of this)
 
