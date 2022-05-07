@@ -52,6 +52,8 @@ Hit Location | Only include balls hit to a specific position | hit-location:LF, 
 On Field With/Against | Stats when a player is on field with another player or against another player(s) | on-field-with:(SS=lindor), on-field-against:(trout~pujols)
 Playing condition | Condition/weather related splits, based on the weather at game start | grass, artificial, rain, clear, temperature:90, wind:10-20 
 Caught By | Pitcher splits based on the catcher | caught-by:(gary sanchez), caught-by:(higgy~austin romine)
+Teammate On Base | Hitting stats with certain teammates on base | teammate-on-first:(trout), teammate-on-second:(trout), teammate-on-third:(trout), teammate-on-base:(trout)
+Opponent On Base | Pitching stats with certain teammates on base | opponent-on-first:(trout), opponent-on-second:(trout), opponent-on-third:(trout), opponent-on-base:(trout)
 Pitch Type | Splits based on pitch type | fastball, breaking, offspeed, four-seam, curveball, knuckle-ball
 Statcast | Query options related to statcast data | pitch-speed:100, pitch-spin:min-2300, exit-velocity:100, hit-distance:400, launch-angle:10-15
 Opponent Standings/Runs/Runs Allowed Ranking | Can only include games against teams that had a top standings, runs, or runs allowed ranking at the end of the season. Can also reverse the ranking to bring back the worst teams | opponent-standings-rank:10, opponent-runs-rank:5-15, opponent-runs-allowed-rank:3-5, opponent-standings-rank:10:reverse
