@@ -86,6 +86,7 @@ Birthday | Can have any comparison only include games on a players birthday |Bir
 Facing Former Team/Franchise | Game facing a player's former team/franchise. Will only count teams a player actually played a game with | facing-former-team, facing-former-franchise
 Official | Various splits based on the game official | official:(ed hochuli), referee:(ed hochuli), linesman:(Greg Devorski), umpire:(Joe West), home-plate-umpire:(Joe West~Angel Hernandez)
 Moon Phase | Stats on days with a given moon phase as of 7 PM ET. For Full/New/First Quarter/Third Quarter moons that occur in the morning, we will also include the previous day | full-moon, waxing-gibbous
+Attendance | Games with certain attendances. Note usually we cannot differentiate between games with zero attendance and games where attendance data was not given | attendance:50000-max
 Negation | Options can be negated, pulling back only results which don't match the option.| Not O:BAL, Not playing-with:(peyton manning), not 2015
 Combination | Can combine options together | stanley cup + conference finals, summer + fall, tuesday + thursday + saturday
 Difference | Can also find the difference between options. For example finding out how much better a player does at home vs away. This will do percent change, so you'd get the percent increase in a player's home stats vs away. Only makes sense doing 2 values | home diff away
