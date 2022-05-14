@@ -53,11 +53,11 @@ Special Stats | Along with the special stats mentioned on the main page, there a
 Examples of stuff that only works with the MLB Compare Bot. Generic example can be found on the main page
 Command | Explanation | Resulting Image
 ---|---|---
-!nhlcompare \<McDavid, Matthews, Mackinnon>[2021 third-period score-margin:-1-1] | Each players stats during the third period of 1 goal games | https://i.imgur.com/HIpbbuS.jpg
-!nhlcompare \<Bergeron + Marchand + Pastrnak, Landeskog + MacKinnon + Rantanen>[2017-2021 on-line-with 5v5] | Each lines 5v5 stats on ice together | https://i.imgur.com/BLcVrBf.jpg
-!nhlcompare \<Auston Matthews>[2021 playoffs O:MTL on-ice-against:(danault), 2021 playoffs O:MTL not on-ice-against:(danault)] | Matthews playoff stats against the Canadians, with Danault on the ice vs Danault off the ice | https://i.imgur.com/Bjj1dQx.png
-!nhlcompare \<Mcdavid, draisaitl>[assisted-on home] | How often Mcdavid and Drai have assisted on eachothers home goals | https://i.imgur.com/8UrUHrD.png
-!nhlcompare <Ovechkin>[shot-on:(Lundqvist) arena:(madison square garden)] | Ovi's stats shooting on Lundqvist at MSG | https://i.imgur.com/69mLz2v.png
+!nhlcompare \<McDavid, Matthews, Mackinnon>[2021 third-period one-goal-game] | Each players stats during the third period of 1 goal games | https://i.imgur.com/xxVIMRL.jpg
+!nhlcompare \<Bergeron + Marchand + Pastrnak, Landeskog + MacKinnon + Rantanen>[2017-now on-line-with 5v5] | Each lines 5v5 stats on ice together | https://i.imgur.com/4ooGOhR.png
+!nhlcompare \<Auston Matthews>[2021 playoffs O:MTL on-ice-against:(danault), 2021 playoffs O:MTL not on-ice-against:(danault)] | Matthews playoff stats against the Canadians, with Danault on the ice vs Danault off the ice | https://i.imgur.com/4ftCnxl.png
+!nhlcompare \<Mcdavid, draisaitl>[assisted-on home] | How often Mcdavid and Drai have assisted on eachothers home goals | https://i.imgur.com/jRf19fZ.png
+!nhlcompare \<Ovechkin>[shot-on:(Lundqvist) arena:(madison square garden)] | Ovi's stats shooting on Lundqvist at MSG | https://i.imgur.com/jhURNs5.png
 
 # Live Stats
 Stats brought back by the bot will update live before stats are posted to Hockey Reference/NHL.com. However this does not work with HRef specific stats (xGF, HD SV%, etc) that I can't calculate myself. If you see an asterisk next to these stats it means there was a game in the comparison that HRef doesn't have yet, so these stats are not updated live.
