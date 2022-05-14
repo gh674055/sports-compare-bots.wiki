@@ -15,7 +15,7 @@ Type| Explanation | Examples
 ---|---|----
 Start Position | Stats in games started in a specific position | qb-start, wr-start, rb-start
 Time | Can have any comparison only include games based on time. This uses the same start time definitions PFR uses (before 12PM ET for morning, 12-1:30PM ET for early-afternoon, 4-6PM ET for late-afternoon, after 7PM ET for night) | morning, early-afternoon, late-afternoon, night
-National Game | Can only include "nationally televised" games. Similar to PFF this is more of an approximation since we don't check if a game was actually nationally televised. This will consider any games not on Sunday, any Sunday games not in early/afternoon, and any playoff games nationally televised | primetime, last 6 primetime games
+National Game | Can only include "nationally televised" games. Similar to PFF this is more of an approximation since we don't check if a game was actually nationally televised. This will consider any games not on Sunday, any Sunday games not in early/afternoon, and any playoff games nationally televised | national-game, last 6 national-games
 Week | Games during a certain week or week range | week:1, 2012 week:2-9, last 9 weeks, first 20 weeks
 Team Conference | Can have any comparison only include playing for a certain league| team-conference:Eastern, 2010-2014 team-conference:Western
 Opponent Conference  | Can have any comparison only include playing against a certain conference | opponent-conference:Eastern, 2010-2014 opponent-conference:Western
@@ -45,10 +45,10 @@ Fantasy	| Fantasy stats are shown by default on some subs, but hidden by default
 Examples of stuff that only works with the NFL Compare Bot. Generic example can be found on the main page
 Command | Explanation | Resulting Image
 ---|---|---
-!nflcompare \<Kirk Cousins, Dak Prescott>[primetime current-winning-opponent] | Kirk's and Dak's stats in primetime games against teams with a winning record going into the game |  https://i.imgur.com/mq0Ucdv.png
-!nflcompare \<Brady>[intradivision temperature:min-31] | Brady's stats in games below freezing against his own division | https://i.imgur.com/GDQNegN.png
-!nflcompare \<Rodgers, Brees, Peyton Manning>[opponent-any/a-allowed-rank:5 underdog] | Stats against top 5 defenses by ANY/A, in games the players team was the underdog | https://i.imgur.com/cdIW000.png
-!nflcompare \<Henry, Kamara, Dalvin Cook>[opponent-fantasy-rb-rank:10] | Stats vs top 10 fantasy defenses against RBs | https://i.imgur.com/ZKUsPgM.jpg
+!nflcompare \<Kirk Cousins, Dak Prescott>[national-game current-winning-opponent] | Kirk's and Dak's stats in "nationally televised" games (see above for what we count for those games) against teams with a winning record going into the game | https://i.imgur.com/qulKL7H.png
+!nflcompare \<Brady>[intradivision temperature:min-31] | Brady's stats in games below freezing against his own division | https://i.imgur.com/aj2cOue.png
+!nflcompare \<Rodgers, Brees, Peyton Manning>[opponent-any/a-allowed-rank:5 underdog] | Stats against top 5 defenses by ANY/A at the end of the season, in games the players team was the underdog | https://i.imgur.com/cdIW000.png
+!nflcompare \<Henry, Kamara, Dalvin Cook>[opponent-fantasy-rb-rank:10] | Stats vs top 10 fantasy defenses against RBs | https://i.imgur.com/Hvo0hAR.jpg
 
 # Stat Coverage
 All of the data for the bot comes from Pro Football Reference. Because of this stats will not update until they are posted to PRef, which is usually the morning after games.
