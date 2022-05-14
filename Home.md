@@ -103,10 +103,10 @@ Command | Explanation | Resulting Image
 ---|---|---
 !mlbcompare \<Kershaw, Verlander, Scherzer>[2016-now playoff starts] | How each pitcher did in playoff starts, from 2016 to now | https://i.imgur.com/fYVydfK.png
 !nflcompare \<Brady, Peyton Manning, Rodgers>[home October-December] | How each QB did in home games from October to December | https://i.imgur.com/9iBsIyE.png
-!nhlcompare \<Crosby>[first round, second round, conference finals, stanley cup] | Crosby's splits across the 4 different playoff rounds | https://i.imgur.com/VjxaRVP.jpg
+!nhlcompare \<Crosby>[first round, second round, conference finals, stanley cup] | Crosby's splits across the 4 different playoff rounds | https://i.imgur.com/uDmqHAg.jpg
 !mlbcompare \<Trout, Bonds, Mantle>[tuesday night summer before age 30 not O:NYY] | How each player did in tuesday night summer games, before turning 30, excluding games against the Yankees because why not | https://i.imgur.com/Y0jPnT2.png
 !nflcompare \<derrick henry, zeke elliot, dalvin cook>[stat:YDS=100 show-record] | Each RBs stats in games they rushed for 100+ yards, including team record | https://i.imgur.com/MWdnxb8.png
-!nhlcompare \<lundqvist, price, fluery, luongo>[first 10 elimination games] | Each goalies stats in their first 10 elimination games | https://i.imgur.com/Tf92PfZ.png
+!nhlcompare \<lundqvist, price, fluery, luongo>[first 10 elimination games] | Each goalies stats in their first 10 elimination games | https://i.imgur.com/lJIciE5.png
 !nflcompare \<brady, manning, rodgers, brees>[show-seasons-leading:5 first 16 seasons] | How often each player finished top 5 in each stat over their first 16 seasons | https://i.imgur.com/uyiSDW8.jpg
 !mlbcompare \<acuna, tatis jr, soto>[last 162 games hide-names hide-dates] | Blind comparison of each player's last 162 games | https://i.imgur.com/dnb8XWL.png 
 
