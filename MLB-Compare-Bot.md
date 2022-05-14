@@ -39,7 +39,7 @@ Leading Off | Stats when leading off any inning, leading off the game (either to
 Out | Splits by number of outs | no-outs, two-outs, outs:1-2, last-out
 Men On Base | Splits by men on base | bases-empty, men-on-base, bases-loaded, risp, man-on-third, men-on-base-number:2
 Count | Splits related to the count. MLB.com will occasionally have different pitch data that BRef | count:1-2, after-count:1-2, swinging-on-count:3-0, strikes:2, balls:1, batter-ahead, pitcher-ahead, even-count, first-pitch, swung-at-first-pitch
-Situation | Splits based on the game situation. For example walk-off tells you how many walk-off Hs/HRs/etc a player had, walk-off-opp tells you their stats in walk off opportunities | walk-off, walk-off-opp, go-ahead, go-ahead-opp, game-tying, game-tying-opp, tying-on-base, tying-on-second, winning-on-third, go-ahead-at-bat, winning-on-deck, last-out
+Situation | Splits based on the game situation. For example walk-off tells you how many walk-off Hs/HRs/etc a player had, walk-off-opp tells you their stats in walk off opportunities | walk-off, walk-off-opp, go-ahead, go-ahead-opp, game-tying, game-tying-opp, tying-on-base, tying-on-second, go-ahead-on-third, go-ahead-at-bat, go-ahead-on-deck, go-ahead-or-tying-on-base, go-ahead-or-tying-at-bat, last-out
 Score | Splits based on the score/score margin/score difference at the time of the event from the POV of the players team. Negatives in the score margin indicate the players team is losing. Score difference will be the absolute value of the score margin so don't use negative numbers with it | score:5-3, score-margin:-5-5, score-difference:5-MAX, tied-game, one-run-game, two-run-game
 Ending Score | All the same options as score, but based on the score at the end of the event instead of the start | ending-score:5-3, ending-score-margin:-5-5, ending-score-difference:5-MAX
 Time Through Lineup/Facing Opponent | Splits based on the number of times through a lineup, or number of times facing a specific opponent | time-through-lineup:2, time-facing-opponent:3-MAX
@@ -75,11 +75,12 @@ Special Stats | Along with the special stats mentioned on the main page, there a
 Examples of stuff that only works with the MLB Compare Bot. Generic example can be found on the main page
 Command | Explanation | Resulting Image
 ---|---|---
-!mlbcompare \<Trout>[tying-on-base outs:2 inning:7th-max] | Trout's stats with 2 outs and the game tying runner on base, from the 7th inning on | https://i.imgur.com/xkzvebh.png
-!mlbcompare \<Machado, Tatis Jr>[T:SDP facing:(Bauer)] | Machado and Tatis Jr's stats facing Bauer, only games they played for the Padres | https://i.imgur.com/8gP3Bhq.png
-!mlbcompare \<Acuna Jr>[leading-off-game first-pitch] | Acuna's stats on the first pitch of the game | https://i.imgur.com/7SUTtFO.png
-!mlbcompare \<Gerrit Cole>[T:NYY caught-by:(gary sanchez) facing-stat:OPS=0.8, T:NYY not caught-by:(gary sanchez) facing-stat:OPS=0.8] | Cole's splits being caught by Gary vs not being caught by Gary, as a yankee, only when facing batters with an OPS of 0.800+ | https://i.imgur.com/GgEyBkM.png
-!mlbcompare <soto, acuna jr, tatis jr>[2021 fastball pitch-speed:95] | Each player's stats against 95+ MPH fastballs in 2021 | https://i.imgur.com/m0Ux1Wi.png
+!mlbcompare \<Big Papi>[go-ahead-or-tying-on-base two-outs inning:7th-max playoffs] | Ortiz's stats with 2 outs and the go ahead or tying runner on base, from the 7th inning on, in the playoffs | https://i.imgur.com/kR3TCzA.png
+!mlbcompare \<Machado, Tatis Jr>[T:SDP facing:(Bauer) with playoffs] | Machado and Tatis Jr's stats facing Bauer, only games they played for the Padres, regular season and playoffs | https://i.imgur.com/qxcJ91I.png
+!mlbcompare \<Acuna Jr>[leading-off-game first-pitch] | Acuna's stats on the first pitch of the game (top or bottom of the 1st) | https://i.imgur.com/WFB8Qm0.png
+!mlbcompare \<Gerrit Cole>[T:NYY caught-by:(gary sanchez) facing-stat:OPS=0.8, T:NYY not caught-by:(gary sanchez) facing-stat:OPS=0.8] | Cole's splits being caught by Gary vs not being caught by Gary, as a yankee, only when facing batters that finished the season with an OPS of 0.800+ | https://i.imgur.com/XUBQDIv.png
+!mlbcompare \<soto, acuna jr, tatis jr>[2021 fastball pitch-speed:95] | Each player's stats against 95+ MPH fastballs in 2021 | https://i.imgur.com/jAW4sR7.png
+!mlbcompare \<judge, stanton>[last 10 PA risp two-outs one-run-game] | Stats in their last 10 plate appearances with runners in scoring position and two-outs in a one run game | https://i.imgur.com/XFbGzfQ.png
 
 # Live Stats
 Stats brought back by the bot will update live before stats are posted to Baseball Reference. However this does not work with BRef specific stats (WAR, DRS, WPA, etc) that I can't calculate myself. If you see an asterisk next to these stats it means there was a game in the comparison that BRef doesn't have yet, so these stats are not updated live.
