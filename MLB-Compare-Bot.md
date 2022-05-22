@@ -69,7 +69,7 @@ Day After Pitching/Hitting | Get batting stats the day after pitching, or pitchi
 Activated From IL | Stats on days the player is activated from the IL | activated-from-IL
 Game/Season Position | Get full games/seasons a player played a certain position. Can specifically get the "primary" position, which for games is the first position they played and for seasons is the position they played the post. | game-position:2B, season-position:2-3, primary-game-position:OF, primary-season-position:IF
 Hitting/Pitching | By default stats are brought up based on the position of the first dude, but you override this by putting "batting" or "pitching" anywhere in the query | batting, 2010 to 2019 pitching
-Special Stats | Along with the special stats mentioned on the main page, there are some specific to the MLB | show-statcast, show-run-support
+Show stats | Along with the stats mentioned on the main page, there are some specific to the MLB | show-statcast, show-run-support
 
 # Examples
 Examples of stuff that only works with the MLB Compare Bot. Generic example can be found on the main page
