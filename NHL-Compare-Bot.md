@@ -47,7 +47,7 @@ Team/Opponent Head Coach | Games played for or against a certain head coach(es) 
 Opponent Standings/Goals/Goals Allowed Ranking | Can only include games against teams that had a top standings, goals, or goals allowed ranking at the end of the season. Can also be reversed to bring back the worst teams | opponent-standings-rank:10, opponent-goals-rank:5-10, opponent-goals-allowed-rank:5-15, opponent-standings-rank:10:reverse
 Fight/Detailed Penalties | Can get information about fights or detailed penalties like game misconducts, stick infractions, delay of game, etc. Using this you can see how many Gordie Howe hat tricks a player has | stat:G stat:A stat:Fight, stick-infraction
 Shot Type | Splits based on shot type | tip-in, deflection, wrist-shot, slap-shot, snap-shot, back-hand, wrap-around
-Special Stats | Along with the special stats mentioned on the main page, there are some specific to the MLB | show-advanced, show-star, show-penalty
+Show stats | Along with the stats mentioned on the main page, there are some specific to the NHL | show-advanced, show-star, show-penalty
 
 # Examples
 Examples of stuff that only works with the MLB Compare Bot. Generic example can be found on the main page
