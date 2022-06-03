@@ -19,7 +19,7 @@ A comma separated list of players to include in the comparison, up to 20 players
 | ------------- | -----|
 | By Name | Mike Trout, Bryce Harper|
 | By Full Name | Michael Nelson Trout, Bryce Aron Max Harper|
-| By Nickname. Note that a match by actual name will always come before a nickname. For example "Goldy" would return Purnal Goldy not Paul Goldschmidt <br> Note that Hockey Reference seems to have pretty much no nicknames, only one I've seen is Ovi | TB12, The Sheriff, Big Ben |
+| By Nickname. Note that a match by actual name will always come before a nickname. For example "Goldy" would return Purnal Goldy not Paul Goldschmidt <br> Also Note that Hockey Reference seems to have pretty much no nicknames, only one I've seen is Ovi | TB12, The Sheriff, Big Ben |
 | By Player ID | ahose01, ahose02 |
 | Combining Player Stats | Ruth + Gehrig, Aaron + Eddie Matthews |
 
