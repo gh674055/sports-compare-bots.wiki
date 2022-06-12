@@ -12,7 +12,9 @@ To start a comparison, make a comment on reddit or send a message to the bot in 
 
 Query options are optional, without them the comparison will be over each player's regular season career
 
-It will NOT work with chats, just messages
+The bot will not automatically pick up edits to a comment, even ninja edits. You'll need to send it the linked message telling it to re run. 
+
+Also it will NOT work with chats, just messages
 
 # Players To Compare
 A comma separated list of players to include in the comparison, up to 20 players. Although I wouldn't suggest getting close to that number because eventually the comment will become too large for reddit and the image will start getting blurry. This just uses Sports-Reference's search page, so anything that works on there should work with the bot.
