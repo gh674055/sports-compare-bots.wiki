@@ -12,7 +12,7 @@ To start a comparison, make a comment on reddit or send a message to the bot in 
 
 Query options are optional, without them the comparison will be over each player's regular season career
 
-The bot will not automatically pick up edits to a comment, even ninja edits. You'll need to send it the linked message telling it to re run. 
+The bot will not automatically pick up edits to a comment, even ninja edits. You'll need to send it the linked message telling it to re run. Same with deletes. 
 
 Also it will NOT work with chats, just messages
 
