@@ -125,10 +125,12 @@ I use my own sorting method when multiple players come back in a search. The two
 Couple things it could be:
 
 1. I don't have the bot looking for comments on all of reddit, just a specific list of subs. If you think you are trying to use it on a new subreddit just hit me up and I'll add it to the list
-2. The bot can't pick up edits, even ninja edits, so if you initially mess up the summoning command (!mlbcompare, !nflcompare, !nhlcompare) you're gonna be out of luck. You could manually send a message to the bot telling it to rerun (put "rerun" as the subject and the comment ID as the body), but at that point its gonna be easier to just make a new comment
+2. The bot can't pick up edits, even ninja edits, so if you initially mess up the summoning command (!mlbcompare, !nflcompare, !nhlcompare) you're gonna be out of luck
 3. Reddit could be having issues processing comments, you can check out https://www.redditstatus.com and if there's problems try again later
 4. You may have gotten unlucky and I was just pushing up new updates when you made the comment, so just try again
 5. Finally there could be a bug, but it's been a while since there were any bugs with skipping comments. But if you think that's happening definitely open an issue or hit me up
+
+If you hit any of these you could manually send a message to the bot telling it to rerun (put "rerun" as the subject and the comment ID as the body), but at that point its probably easier to just make a new comment. It's not the easiest thing to find a comment's ID
 
 # Reddit Accounts
 
