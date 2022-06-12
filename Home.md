@@ -47,7 +47,7 @@ Playoffs | The default for almost every option is to only show regular season st
 Playoff shortcuts| Shortcuts to only grab certain playoff rounds | World Series, Stanley Cup, Super Bowl, League Championship (MLB), Conference Finals (NHL), Conference Championship (NFL), Division Series (MLB), Second Round (NHL), Divisional (NFL), Wild Card (MLB and NFL), First Round (NHL), Play In/Qualifying Round/Round Robin (NHL)
 League Playoff shortcuts | Can specify a certain league for the shortcuts | American League Championship (MLB), AFC Conference Championship (NFL), Eastern Conference Championship (NHL)
 Series Game | Only grab certain playoff series games (doesn't work for NFL) | series-game:7, series-game:1-4
-Elimination/Clinching/Winner Take All | Only grab elimination, clinching, or winner take all playoff games (doesn't work for NFL) | elimination, clinching, elimination-or-clinching, winner-take-all, last 3 years elimination
+Elimination/Clinching/Winner Take All | Only grab elimination, clinching, or winner take all playoff games (doesn't work for NFL). Based on games where the player's team could be potentially eliminated or clinch the series | elimination, clinching, elimination-or-clinching, winner-take-all, last 3 years elimination
 Ahead/Behind/Even In Series | Only playoff games the player's team was ahead, behind, or even in the series (doesn't work for NFL) | ahead-in-series, behind-in-series, last 3 years even-in-series
 Location | Can have any comparison only be for home/away games| away, 2016 away, last 10 home starts
 Arena/Stadium | Only include games played in a specific arena(s). | stadium:(fenway park), 2012 arena:(nassau coliseum), stadium:(gillette~lambeau)
