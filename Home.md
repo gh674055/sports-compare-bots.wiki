@@ -120,8 +120,15 @@ Command | Explanation | Resulting Image
 # Search Results
 I use my own sorting method when multiple players come back in a search. The two biggest factors are if a player is currently active or made the HOF, however it also takes into account making all star games/pro bowls, career length, etc. If the comparison isn't bringing back the right players, usually you can get the right one by specifying a full name (William Michael Smith vs William Dills Smith). In even rarer cases where full names are exactly the same, you can use Sports Reference IDs (ahose01 vs ahose02).
 
-# Bot not working?
-I don't have the bot looking for comments on all of reddit, just a specific list of subs. If you want me to add a new sub just hit me up on reddit or open a issue
+# Bot not responding?
+
+Couple things it could be:
+
+1. I don't have the bot looking for comments on all of reddit, just a specific list of subs. If you think you are trying to use it on a new subreddit just hit me up and I'll add it to the list
+2. The bot can't pick up edits, so if you initially mess up the summoning command (!mlbcompare, !nflcompare, !nhlcompare) you're gonna be out of luck. You could manually send a message to the bot telling it to rerun (put "rerun" as the subject and the comment ID as the body), but at that point its gonna be easier to just make a new comment
+3. Reddit could be having issues processing comments, you can check out https://www.redditstatus.com and if there's problems try again later
+4. You may have gotten unlucky and I was just pushing up new updates when you made the comment, so just try again
+5. Finally there could be a bug, but it's been a while since there were any bugs with skipping comments. But if you think that's happening definitely open an issue or hit me up
 
 # Reddit Accounts
 
