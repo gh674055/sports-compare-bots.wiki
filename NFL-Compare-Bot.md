@@ -60,10 +60,8 @@ Event | Points
 ---|---
 Passing TD | 4
 All Purpose TD | 6
-All Purpose 2PM | 2
+2PM | 2
 25 Yards Passing | 1
 10 Yards Scrimmage | 1
 Int | -2
 Fumble Lost | -2
-
-If you notice a slight difference with standard scoring and QBs, it's probably because I don't give any points for passing 2PMs. As far as I can tell pro football reference doesn't show these anywhere
