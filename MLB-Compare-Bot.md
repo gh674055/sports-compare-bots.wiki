@@ -11,6 +11,8 @@ Query options are optional, without them the comparison will be over each player
 # MLB Specific Query Options
 These query options will only work with the MLB Compare Bot. Options that work with each bot can be found at the home page
 
+Multiple query options can be used which will AND the options together
+
 Type| Explanation | Examples
 ---|---|----
 Time | Can have any comparison only include day or night games. This uses whatever baseball reference indicates for each game, except for live games since baseball reference doesn't do those. For live games we use what mlb.com indicates instead. Keep this in mind as sometimes they will differ for the same game. Will be slow with playoff games | day, 2016 night
