@@ -11,6 +11,8 @@ Query options are optional, without them the comparison will be over each player
 # NHL Specific Query Options
 These query options will only work with the NHL Compare Bot. Options that work with each bot can be found at the home page
 
+Multiple query options can be used which will AND the options together
+
 Type| Explanation | Examples
 ---|---|----
 Time | Can have any comparison only include games based on time. Morning games are before noon, early afternoon games before 3, late afternoon games before 6, night games after 6. Times are in the time zone the game is played in | morning, early-afternoon, late-afternoon, night
