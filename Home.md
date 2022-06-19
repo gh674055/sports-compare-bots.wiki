@@ -30,6 +30,8 @@ A comma separated list of players to include in the comparison, up to 20 players
 # Query Options
 These query options will work with any of the bots. Each bot's own page will have the options specific to that bot
 
+Multiple query options can be used which will AND the options together
+
 Type| Explanation | Examples
 ---|---|----
 Career | The default comparison when there's no option provided, over the players entire regular season career | career, (when there's no option provided)
