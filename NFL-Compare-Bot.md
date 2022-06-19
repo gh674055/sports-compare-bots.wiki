@@ -11,6 +11,8 @@ Query options are optional, without them the comparison will be over each player
 # NFL Specific Query Options
 These query options will only work with the NFL Compare Bot. Options that work with each bot can be found at the home page
 
+Multiple query options can be used which will AND the options together
+
 Type| Explanation | Examples
 ---|---|----
 Start Position | Stats in games started in a specific position | qb-start, wr-start, rb-start
