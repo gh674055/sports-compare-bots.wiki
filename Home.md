@@ -16,7 +16,7 @@ The bot will not automatically pick up edits to a comment, even ninja edits. You
 
 You can only have one comparison per comment
 
-Also it will NOT work with chats, just messages
+It will NOT work with chats, just messages
 
 # Players To Compare
 A comma separated list of players to include in the comparison, up to 20 players. Although I wouldn't suggest getting close to that number because eventually the comment will become too large for reddit and the image will start getting blurry. This just uses Sports-Reference's search page, so anything that works on there should work with the bot.
