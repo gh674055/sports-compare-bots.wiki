@@ -89,7 +89,7 @@ Month | Can have any comparison only include during a specific month, or a range
 Temperate Season | Can have any comparison only include during a season. This is determined by the equinox/solstice days of that year | summer, winter, fall, spring
 Day | Can have a comparison only count games played on a certain day, or a range of them | Sunday, 2018 Saturday-Sunday
 Date | Can have a comparison only count games played on a certain day of month, or a range of them |Dt:1st, 2018 Date:20th-21st
-Dates | Can include games that only occurred in an arbitrary list of date |dates:(01/01/2000~12/12/2001~02/02/2003)
+Dates | Can include games that only occurred in an arbitrary list of dates |dates:(01/01/2000/~12/12/2001/~02/02/2003)
 Holiday | Can bring back games on a certain holiday. Should work with a good amount of US holidays | holiday:(Thanksgiving), holiday:(Fathers Day)
 Birthday | Can have any comparison only include games on a players birthday |Birthday, 2018 Birthday
 Facing Former Team/Franchise | Game facing a player's former team/franchise. Will only count teams a player actually played a game with | facing-former-team, facing-former-franchise
