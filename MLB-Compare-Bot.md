@@ -48,6 +48,7 @@ Score | Splits based on the score/score margin/score difference at the time of t
 Ending Score | All the same options as score, but based on the score at the end of the event instead of the start | ending-score:5-3, ending-score-margin:-5-5, ending-score-difference:5-MAX
 Time Through Lineup/Facing Opponent | Splits based on the number of times through a lineup, or number of times facing a specific opponent | time-through-lineup:2, time-facing-opponent:3-MAX
 Facing Starter | Splits when facing a starter or reliever | facing-starter, 2021 not facing-starter
+Facing Rookie | Splits when facing a rookie | facing-rookie, 2021 not facing-rookie
 Pitch Count/Innings Pitched | Splits after throwing a certain number of pitches or innings | pitch-count:90, innings-pitched:7
 At Bat Pitch Count | Splits on at bats that go a specific number of pitches | at-bat-pitch-count:3, at-bat-pitch-count:7-MAX
 Batting In Front Of/Behind | Batting splits while appearing in the order in front of or behind a specific player(s) | batting-in-front:(trout), batting-behind:(trout~pujols)
