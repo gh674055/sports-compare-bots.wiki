@@ -127,6 +127,12 @@ Command | Explanation | Resulting Image
 # Search Results
 I use my own sorting method when multiple players come back in a search. The two biggest factors are if a player is currently active or made the HOF, however it also takes into account making all star games/pro bowls, career length, etc. If the comparison isn't bringing back the right players, usually you can get the right one by specifying a full name (William Michael Smith vs William Dills Smith). In even rarer cases where full names are exactly the same, you can use Sports Reference IDs (ahose01 vs ahose02).
 
+# Certain stats not appearing?
+There's a couple reasons why this could be happening:
+1. In general there are three modes with the bot, stats by season (including splits by team), stats by game, and stats by play. Some stats only appear in in certain types, like WAR and awards only appear if you do stats by season.
+2. If a stat wasn't tracked for the entirety of the time frame for each player in the comparison it will hide that stat. For example if you compare Wayne Gretzky to Mario Lemieux it won't show any 5v5 stats because those weren't tracked during their careers.
+3. The awards table wont show up if none of the players in the comparison have any awards. This is to save space instead of showing a table full of zeros.
+
 # Bot not responding?
 
 Couple things it could be:
