@@ -51,6 +51,7 @@ Facing Starter | Splits when facing a starter or reliever | facing-starter, 2021
 Facing Rookie | Splits when facing a rookie | facing-rookie, 2021 not facing-rookie
 Pitch Count/Innings Pitched | Splits after throwing a certain number of pitches or innings | pitch-count:90, innings-pitched:7
 At Bat Pitch Count | Splits on at bats that go a specific number of pitches | at-bat-pitch-count:3, at-bat-pitch-count:7-MAX
+Batting Order | Splits based on spot in the batting order | batting-second, batting-order:1-4
 Batting In Front Of/Behind | Batting splits while appearing in the order in front of or behind a specific player(s) | batting-in-front:(trout), batting-behind:(trout~pujols)
 Hit Location | Only include balls hit to a specific position | hit-location:LF, hit-location:SS
 On Field With/Against | Stats when a player is on field with another player or against another player(s) | on-field-with:(SS=lindor), on-field-against:(trout~pujols)
