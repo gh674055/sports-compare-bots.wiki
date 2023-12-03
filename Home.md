@@ -1,3 +1,6 @@
+# The nhlcompare bot is currently not working. The NHL API has recently undergone a lot of changes and I haven't had the chance to update the bot yet
+
+
 This page is for information generic to all the comparison bots. For information specific to each bot check out the bot's wiki page
 
 # Format
