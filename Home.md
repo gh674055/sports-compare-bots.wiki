@@ -1,4 +1,5 @@
-**The nhlcompare bot is currently not working. The NHL API has recently undergone a lot of changes and I haven't had the chance to update the bot yet**
+**The nflcompare bot is currently not working. Pro Football Reference put their sites behind cloudfare so I can't scrape off them anymore**
+**The nhlcompare bot is also not working. The NHL API has recently undergone a lot of changes and I haven't had the chance to update the bot yet**
 
 
 This page is for information generic to all the comparison bots. For information specific to each bot check out the bot's wiki page
